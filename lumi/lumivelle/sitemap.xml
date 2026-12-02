@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://rigorrevview.site/lumi/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://rigorrevview.site/lumi/imagens/lumivelle-product1.png</image:loc>
+      <image:title>LumiVelle supplement bottle</image:title>
+      <image:caption>LumiVelle: natural botanical blend for daily wellness</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://rigorrevview.site/lumi/imagens/lumivelle-product2.png</image:loc>
+      <image:title>LumiVelle full label view</image:title>
+      <image:caption>LumiVelle supplement bottle close-up with label detail</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://rigorrevview.site/lumi/imagens/lumivelle-oferta1.png</image:loc>
+      <image:title>LumiVelle 1 bottle package</image:title>
+      <image:caption>LumiVelle 1-bottle 30-day supply</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://rigorrevview.site/lumi/imagens/lumivelle-oferta2.png</image:loc>
+      <image:title>LumiVelle 2 bottles package</image:title>
+      <image:caption>LumiVelle 2-bottle 60-day supply</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://rigorrevview.site/lumi/imagens/lumivelle-oferta3.png</image:loc>
+      <image:title>LumiVelle 3 bottles package</image:title>
+      <image:caption>LumiVelle 3-bottle 90-day supply</image:caption>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://rigorrevview.site/lumi/imagens/lumivelle-product4.png</image:loc>
+      <image:title>LumiVelle special offer box</image:title>
+      <image:caption>LumiVelle discount box special offer</image:caption>
+    </image:image>
+  </url>
+</urlset>
