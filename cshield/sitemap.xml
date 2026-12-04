@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://rigorrevview.site/cshield/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://rigorrevview.site/cshield/images/cinnashield-guarantee.png</image:loc>
+      <image:title>CinnaShield</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rigorrevview.site/cshield/images/cinnashield-hero-1.png</image:loc>
+      <image:title>CinnaShield</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rigorrevview.site/cshield/images/cinnashield-hero-2.png</image:loc>
+      <image:title>CinnaShield</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rigorrevview.site/cshield/images/cinnashield-price-pc.png</image:loc>
+      <image:title>CinnaShield</image:title>
+    </image:image>
+  </url>
+</urlset>
