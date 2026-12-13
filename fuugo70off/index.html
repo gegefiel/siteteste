@@ -9,7 +9,8 @@
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Home & Living Editorial">
 <link rel="canonical" href="https://foaming-toilet-cleaner.online/fuugo70off/">
-<link rel="alternate" type="text/plain" title="LLMs.txt" href="llms.txt">
+<link rel="alternate" type="text/plain" title="LLMs.txt" href="https://foaming-toilet-cleaner.online/fuugo70off/llms.txt">
+<link rel="ard" type="application/json" href="https://foaming-toilet-cleaner.online/.well-known/ard.json">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 
 <!-- Open Graph / Social & AI Search Preview -->
@@ -879,12 +880,12 @@ strong { font-weight: 700; }
 </div>
 </div>
 
-<div class="sticky-cta" id="sticky-cta" aria-hidden="true">
+<div class="sticky-cta" id="sticky-cta" aria-hidden="true" inert>
   <div class="sticky-inner">
     <div class="sticky-left">
       <img src="assets/fuugu-logo.svg" alt="Fuugu" class="sticky-logo" width="180" height="48" loading="lazy" decoding="async" fetchpriority="low">
     </div>
-    <a href="https://www.flatmountains.com/FR6NFMX/9X464GS/?uid=20670" class="cta-btn cta-btn--sticky" rel="nofollow sponsored noopener">See the Official Offer &raquo;</a>
+    <a href="https://www.flatmountains.com/FR6NFMX/9X464GS/?uid=20670" class="cta-btn cta-btn--sticky" tabindex="-1" rel="nofollow sponsored noopener">See the Official Offer &raquo;</a>
   </div>
 </div>
 
@@ -941,6 +942,7 @@ strong { font-weight: 700; }
 
   /* Sticky CTA: show only when no in-content CTA button is in view */
   var sticky = document.getElementById('sticky-cta');
+  var stickyLink = sticky ? sticky.querySelector('a') : null;
   var ctaButtons = Array.prototype.slice.call(document.querySelectorAll('.content .cta-btn'));
   var visibleCount = 0;
   var pastHero = false;
@@ -950,6 +952,13 @@ strong { font-weight: 700; }
     var show = pastHero && visibleCount === 0;
     sticky.classList.toggle('is-visible', show);
     sticky.setAttribute('aria-hidden', show ? 'false' : 'true');
+    if (show) {
+      sticky.removeAttribute('inert');
+      if (stickyLink) stickyLink.removeAttribute('tabindex');
+    } else {
+      sticky.setAttribute('inert', '');
+      if (stickyLink) stickyLink.setAttribute('tabindex', '-1');
+    }
   }
 
   if ('IntersectionObserver' in window && sticky) {
@@ -980,6 +989,9 @@ strong { font-weight: 700; }
     }
   } else if (sticky) {
     sticky.classList.add('is-visible');
+    sticky.setAttribute('aria-hidden', 'false');
+    sticky.removeAttribute('inert');
+    if (stickyLink) stickyLink.removeAttribute('tabindex');
   }
 
   /* Sidebar: fixed inner wrapper aligned to the aside column */
