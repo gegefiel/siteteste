@@ -1,0 +1,18 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:foaming-toilet-cleaner.online:content:llms",
+      "displayName": "Home & Living LLMs.txt Documentation",
+      "type": "text/plain",
+      "url": "https://foaming-toilet-cleaner.online/fuugo70off/llms.txt",
+      "representativeQueries": [
+        "How to remove hard water toilet rings without scrubbing",
+        "Fuugu foaming toilet bowl cleaner usage instructions",
+        "Is Fuugu foaming toilet cleaner septic safe and bleach free"
+      ],
+      "trustManifest": {
+        "identity": "Home & Living Editorial (foaming-toilet-cleaner.online)"
+      }
+    }
+  ]
+}
