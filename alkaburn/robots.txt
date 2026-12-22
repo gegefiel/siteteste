@@ -1,0 +1,46 @@
+# Buscadores tradicionais e imagens (Google AI Overviews / AI Mode e Copilot usam Googlebot/Bingbot)
+User-agent: Googlebot
+User-agent: Googlebot-Image
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: DuckDuckBot
+Allow: /
+
+# Rastreadores de anúncios (não são cobertos por User-agent: *)
+User-agent: AdsBot-Google
+User-agent: OAI-AdsBot
+Allow: /
+
+# Buscadores de IA (indexação e citação em respostas)
+User-agent: OAI-SearchBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: DuckAssistBot
+User-agent: Meta-WebIndexer
+User-agent: Amzn-SearchBot
+Allow: /
+
+# Leitores em tempo real acionados por usuários
+User-agent: ChatGPT-User
+User-agent: Claude-User
+User-agent: Perplexity-User
+User-agent: Meta-ExternalFetcher
+User-agent: Amzn-User
+Allow: /
+
+# Regra geral para os demais crawlers
+User-agent: *
+Allow: /
+
+# Opcional: para impedir uso em TREINAMENTO de modelos mantendo a visibilidade nas buscas de IA,
+# remova o "#" das linhas abaixo. (Google-Extended não remove o site das AI Overviews.)
+# User-agent: GPTBot
+# User-agent: ClaudeBot
+# User-agent: CCBot
+# User-agent: Google-Extended
+# User-agent: Applebot-Extended
+# User-agent: meta-externalagent
+# Disallow: /
+
+# Sitemap na raiz do domínio (fora de qualquer bloco User-agent)
+Sitemap: https://us-alkaburn.site/sitemap.xml
