@@ -45,7 +45,7 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 .wrap{max-width:76rem;margin-inline:auto;padding-inline:1.25rem}
 .ic{width:1em;height:1em;fill:currentColor;flex-shrink:0}
 
-/* ---------- buttons ---------- */
+/* ---------- botões ---------- */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border-radius:999px;font-weight:700;transition:transform .2s ease,box-shadow .2s ease,filter .2s ease;white-space:nowrap}
 .btn-primary{background:var(--grad-primary);color:#fff;box-shadow:var(--shadow-md)}
 .btn-primary:hover{transform:translateY(-2px);filter:brightness(1.06)}
@@ -86,7 +86,6 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 .chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
 .chip{display:inline-flex;align-items:center;gap:.45rem;background:var(--card);border:1px solid var(--border);border-radius:999px;padding:.45rem .95rem;font-size:.75rem;font-weight:700;color:color-mix(in oklab,var(--foreground) 85%,transparent);box-shadow:0 1px 2px rgba(0,0,0,.04)}
 .chip .ic{color:var(--primary)}
-/* hero visual */
 .hero-vis{position:relative;min-height:340px;display:grid;place-items:center}
 .hero-glow{position:absolute;inset:8%;background:radial-gradient(circle,#f7b45a 0%,rgba(224,90,30,.5) 45%,transparent 70%);filter:blur(28px);animation:ember 5s ease-in-out infinite}
 .orbit,.orbit2{position:absolute;border-radius:50%;pointer-events:none}
@@ -97,6 +96,10 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 .bottles svg{filter:drop-shadow(0 30px 35px rgba(90,35,0,.35))}
 .bottles .b-side{width:104px;height:182px}
 .bottles .b-mid{width:132px;height:231px;margin-bottom:6px}
+/* estilos equivalentes caso você troque os SVGs por <img> */
+.bottles img{object-fit:contain;filter:drop-shadow(0 30px 35px rgba(90,35,0,.35))}
+.bottles img.b-side{width:104px;height:182px}
+.bottles img.b-mid{width:132px;height:231px;margin-bottom:6px}
 .fpill{position:absolute;display:inline-flex;align-items:center;gap:.4rem;background:color-mix(in oklab,var(--card) 92%,transparent);backdrop-filter:blur(6px);border:1px solid var(--border);border-radius:999px;padding:.42rem .85rem;font-size:.7rem;font-weight:700;color:var(--ink);box-shadow:0 10px 24px -14px rgba(90,35,0,.5);animation:floatBottle 6s ease-in-out infinite}
 .fpill .ic{color:var(--primary)}
 .fp1{top:4%;left:0}.fp2{top:0;right:4%;animation-delay:-1.5s}.fp3{top:42%;left:-3%;animation-delay:-3s}.fp4{top:38%;right:-3%;animation-delay:-2.2s}.fp5{bottom:6%;left:8%;animation-delay:-4s}.fp6{bottom:2%;right:10%;animation-delay:-.8s}
@@ -120,10 +123,11 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 .toc a.active i{color:#b3400e}
 .offer{background:var(--grad-primary);border-radius:20px;padding:1.4rem;color:#fff;text-align:center;box-shadow:var(--shadow-lg)}
 .offer svg{width:74px;height:130px;margin:0 auto .6rem;filter:drop-shadow(0 18px 20px rgba(0,0,0,.35))}
+.offer img{width:74px;height:130px;margin:0 auto .6rem;object-fit:contain;filter:drop-shadow(0 18px 20px rgba(0,0,0,.35))}
 .offer h4{font-family:var(--font-heading);font-size:1.25rem;font-weight:700;line-height:1.2}
 .offer p{font-size:.8rem;color:rgba(255,255,255,.85);margin:.5rem 0 1rem}
 
-/* ---------- article ---------- */
+/* ---------- artigo ---------- */
 .post>p{margin-bottom:1.25rem;font-size:1.0625rem;line-height:2rem;color:color-mix(in oklab,var(--foreground) 85%,transparent)}
 .post>p strong{color:var(--ink);font-weight:700}
 .post>p a{color:#b3400e;font-weight:700;text-decoration:underline;text-underline-offset:4px}
@@ -135,9 +139,10 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 .dropcap::first-letter{float:left;font-family:var(--font-heading);font-size:4.4rem;line-height:1;font-weight:700;color:var(--primary);margin:.15rem .6rem 0 0}
 .fig{margin:2rem 0}
 .fig .art{width:100%;height:auto;border-radius:20px;box-shadow:var(--shadow-lg)}
+img.art{object-fit:cover} /* garante que <img> trocado mantenha o mesmo visual */
 .fig figcaption{margin-top:.8rem;text-align:center;font-size:.78rem;color:var(--muted-foreground)}
 
-/* pillars */
+/* pilares */
 .pillars{display:grid;gap:1rem;margin:1.6rem 0}
 @media(width>=48rem){.pillars{grid-template-columns:repeat(3,1fr)}}
 .pillar{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:1.4rem;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
@@ -147,14 +152,14 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 .pillar h4{font-family:var(--font-heading);font-size:1.15rem;color:var(--ink);margin:.7rem 0 .4rem}
 .pillar p{font-size:.88rem;color:var(--muted-foreground)}
 
-/* guarantee banner */
+/* banner garantia */
 .banner{background:var(--grad-dark);border-radius:24px;padding:2.2rem;color:#fff;position:relative;overflow:hidden;margin:2.6rem 0;box-shadow:var(--shadow-lg)}
 .banner::after{content:"";position:absolute;right:-70px;top:-70px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(245,194,107,.35),transparent 70%)}
 .banner .pill-tag{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25);color:#ffd9a8}
 .banner h3{font-family:var(--font-heading);font-size:clamp(1.4rem,3vw,1.9rem);margin:1rem 0 .7rem;color:#fff}
 .banner p{color:rgba(255,255,255,.82);max-width:36rem;font-size:.95rem;margin-bottom:1.4rem}
 
-/* steps */
+/* passos */
 .steps{display:flex;flex-direction:column;gap:.8rem;margin:1.5rem 0}
 .step{display:flex;gap:1rem;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1rem 1.2rem;align-items:flex-start;transition:transform .2s,box-shadow .2s}
 .step:hover{transform:translateX(4px);box-shadow:0 10px 24px -18px rgba(90,35,0,.6)}
@@ -162,13 +167,13 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 .step h4{font-size:.98rem;color:var(--ink);font-weight:700}
 .step p{font-size:.88rem;color:var(--muted-foreground)}
 
-/* benefits */
+/* benefícios */
 .benefits{display:grid;gap:.7rem;margin:1.4rem 0}
 @media(width>=40rem){.benefits{grid-template-columns:1fr 1fr}}
 .benefits li{display:flex;gap:.6rem;align-items:center;background:var(--secondary);border-radius:12px;padding:.75rem 1rem;font-size:.9rem;font-weight:600;color:var(--ink)}
 .benefits .ic{color:#b3400e;background:#fff;border-radius:50%;padding:.22rem;width:1.35rem;height:1.35rem}
 
-/* pros cons */
+/* prós e contras */
 .pc{display:grid;gap:1rem;margin:1.5rem 0}
 @media(width>=48rem){.pc{grid-template-columns:1fr 1fr}}
 .pc-card{border-radius:var(--radius);padding:1.5rem}
@@ -183,7 +188,7 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 .pc-cons h4{color:var(--destructive)}
 .pc-cons .ic{color:var(--destructive)}
 
-/* testimonials */
+/* depoimentos */
 .quotes{display:grid;gap:1rem;margin:1.6rem 0}
 @media(width>=40rem){.quotes{grid-template-columns:1fr 1fr}}
 .quote{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:1.3rem;display:flex;flex-direction:column;gap:.8rem;transition:transform .2s,box-shadow .2s}
@@ -195,7 +200,7 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 .quote .who .nm{font-size:.85rem;font-weight:700;color:var(--ink)}
 .quote .who .mt{font-size:.72rem;color:var(--muted-foreground)}
 
-/* pricing */
+/* preços */
 .plans{display:grid;gap:1.1rem;margin:1.8rem 0;align-items:stretch}
 @media(width>=48rem){.plans{grid-template-columns:repeat(3,1fr)}}
 .plan{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:1.6rem 1.4rem;text-align:center;display:flex;flex-direction:column;gap:.55rem;position:relative;transition:transform .25s,box-shadow .25s}
@@ -218,10 +223,10 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 .plan.featured .supply,.plan.featured .total,.plan.featured .note,.plan.featured .price span{color:rgba(255,255,255,.75)}
 .plan.featured .total b{color:var(--accent)}
 
-/* verdict card */
+/* veredito */
 .verdict{display:flex;gap:1.4rem;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:24px;padding:1.6rem;margin:2rem 0;box-shadow:var(--shadow-md);flex-wrap:wrap}
 .verdict svg.vb{width:86px;height:150px;flex-shrink:0;filter:drop-shadow(0 18px 20px rgba(90,35,0,.3))}
-.verdict .vb-wrap{flex-shrink:0}
+.verdict img.vb{width:86px;height:150px;flex-shrink:0;object-fit:contain;filter:drop-shadow(0 18px 20px rgba(90,35,0,.3))}
 .verdict h3{margin:0 0 .4rem;font-size:1.35rem}
 .verdict p{font-size:.88rem;color:var(--muted-foreground);margin:.4rem 0 1rem}
 .verdict .stars .ic{color:var(--primary)}
@@ -239,7 +244,7 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 .faq-panel p{padding:0 1.3rem 1.2rem;font-size:.92rem;color:var(--muted-foreground)}
 .final-cta{text-align:center;margin:3rem 0 1rem}
 
-/* footer */
+/* rodapé */
 .ft{background:var(--ink);color:rgba(253,249,243,.72);margin-top:3rem}
 .ft-in{padding:3rem 0 2.4rem;display:grid;gap:1.2rem}
 .ft .logo{color:#fdf9f3}
@@ -248,11 +253,11 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 .ft p b{color:rgba(253,249,243,.9)}
 .ft .copy{font-size:.75rem;color:rgba(253,249,243,.5)}
 
-/* toast */
+/* toast de compra */
 .toast{position:fixed;left:1rem;bottom:1rem;z-index:60;width:min(22rem,calc(100vw - 2rem));background:var(--card);border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow-lg);padding:1rem;display:flex;gap:.9rem;align-items:flex-start;transform:translateY(140%);opacity:0;transition:transform .5s cubic-bezier(.2,.9,.3,1.1),opacity .4s}
 @media(width>=40rem){.toast{left:1.5rem;bottom:1.5rem}}
 .toast.show{transform:translateY(0);opacity:1}
-.toast svg{width:44px;height:77px;flex-shrink:0;filter:drop-shadow(0 8px 10px rgba(90,35,0,.3))}
+.toast svg,.toast>img{width:44px;height:77px;flex-shrink:0;object-fit:contain;filter:drop-shadow(0 8px 10px rgba(90,35,0,.3))}
 .toast .t1{font-size:.85rem;color:var(--muted-foreground)}
 .toast .t1 strong{color:var(--ink)}
 .toast .t2{font-size:.85rem;font-weight:700;color:#b3400e;margin:.1rem 0 .3rem}
@@ -264,7 +269,34 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 </head>
 <body>
 
-<!-- ======= SVG SYMBOL LIBRARY ======= -->
+<!-- ======================================================================
+  COMO TROCAR AS IMAGENS DESTA PÁGINA — LEIA ANTES DE EDITAR
+  ----------------------------------------------------------------------
+  Opção 1 (RECOMENDADA, sem editar o HTML):
+    Role até o final da página, dentro da tag <script>, e localize o
+    objeto IMAGENS. Cole o caminho ou URL de cada imagem entre as aspas:
+        metabolismo: "images/metabolismo.jpg",
+        botanicos:   "images/botanicos.webp",
+        rotina:      "images/rotina.jpg",
+        pacotes:     "images/pacotes.png",
+        casal:       "images/casal.jpg",
+        garrafa:     "images/garrafa.png"
+    O script substitui automaticamente cada ilustração SVG pelo seu
+    arquivo (mantendo classes, tamanhos e legendas). Deixando "" vazio,
+    a ilustração SVG embutida continua sendo exibida.
+
+  Opção 2 (manual):
+    Cada ponto de troca está marcado no HTML com um comentário
+    <!-- TROCAR IMAGEM: nome -->. Basta apagar o bloco <svg ...>...</svg>
+    correspondente e colocar no lugar:
+        <img class="art" src="sua-imagem.jpg" alt="descrição">
+    Para a garrafa (hero, card lateral, veredito e toast), use:
+        <img class="b-side|b-mid|vb" src="sua-garrafa.png" alt="AlkaBurn">
+    Os estilos de <img> equivalentes já existem no CSS acima.
+======================================================================= -->
+
+<!-- Biblioteca de símbolos SVG (garrafa + ícones). Se usar a Opção 1 com
+     "garrafa", os <svg> marcados com data-img="garrafa" viram <img>. -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <linearGradient id="gBottle" x1="0" y1="0" x2="1" y2="1">
@@ -340,10 +372,12 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
       <div class="hero-glow"></div>
       <div class="orbit"><i></i></div>
       <div class="orbit2"><i></i></div>
+      <!-- TROCAR IMAGEM: garrafa (hero) — preencha IMAGENS.garrafa no script
+           ou substitua cada <svg> abaixo por <img class="b-side"> / <img class="b-mid"> -->
       <div class="bottles">
-        <svg class="b-side" viewBox="0 0 120 210"><use href="#bottle"/></svg>
-        <svg class="b-mid" viewBox="0 0 120 210"><use href="#bottle"/></svg>
-        <svg class="b-side" viewBox="0 0 120 210"><use href="#bottle"/></svg>
+        <svg class="b-side" data-img="garrafa" viewBox="0 0 120 210" alt="AlkaBurn bottle"><use href="#bottle"/></svg>
+        <svg class="b-mid" data-img="garrafa" viewBox="0 0 120 210" alt="AlkaBurn bottle"><use href="#bottle"/></svg>
+        <svg class="b-side" data-img="garrafa" viewBox="0 0 120 210" alt="AlkaBurn bottle"><use href="#bottle"/></svg>
       </div>
       <span class="fpill fp1"><svg class="ic"><use href="#flame"/></svg> Metabolism support</span>
       <span class="fpill fp2"><svg class="ic"><use href="#target"/></svg> Weight management</span>
@@ -355,7 +389,7 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
   </div>
 </section>
 
-<!-- ======= MAIN ======= -->
+<!-- ======= CONTEÚDO ======= -->
 <main class="wrap layout">
   <article class="post">
     <p class="dropcap">If you have ever felt like your body quietly changed the rules on you — same meals, same routine, yet the scale creeps up and your energy dips by mid-afternoon — you are far from alone. That frustration is exactly why AlkaBurn™ has been getting so much attention this year. It promises to support the engine that sits underneath every diet and workout plan: your metabolism.</p>
@@ -372,7 +406,9 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 
     <h2 id="why-slows">Why Your Metabolism Slows Down (And Why It Matters)</h2>
     <figure class="fig">
-      <svg class="art" viewBox="0 0 800 440" role="img" aria-label="Illustration of the body's inner metabolic furnace">
+      <!-- TROCAR IMAGEM: metabolismo — preencha IMAGENS.metabolismo no script
+           ou substitua este <svg class="art"> por <img class="art" src="..." alt="..."> -->
+      <svg class="art" data-img="metabolismo" viewBox="0 0 800 440" alt="Illustration of the body's inner metabolic furnace">
         <defs>
           <linearGradient id="mBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde8d3"/><stop offset="1" stop-color="#f8cda6"/></linearGradient>
           <radialGradient id="mCore" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd98e"/><stop offset=".45" stop-color="#f0762b"/><stop offset="1" stop-color="#f0762b" stop-opacity="0"/></radialGradient>
@@ -424,7 +460,9 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 
     <h2 id="formula">Inside the Formula</h2>
     <figure class="fig">
-      <svg class="art" viewBox="0 0 800 440" role="img" aria-label="Flat lay of botanical metabolism ingredients">
+      <!-- TROCAR IMAGEM: botanicos — preencha IMAGENS.botanicos no script
+           ou substitua este <svg class="art"> por <img class="art" src="..." alt="..."> -->
+      <svg class="art" data-img="botanicos" viewBox="0 0 800 440" alt="Flat lay of botanical metabolism ingredients">
         <rect width="800" height="440" fill="#f7f1e6"/>
         <g stroke="#eee4d2" stroke-width="3"><path d="M0 60h800M0 160h800M0 260h800M0 360h800" opacity=".6"/></g>
         <ellipse cx="190" cy="210" rx="105" ry="46" fill="#e6dac4"/>
@@ -465,7 +503,9 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 
     <h2 id="how-to-use">How to Use AlkaBurn™ for the Best Results</h2>
     <figure class="fig">
-      <svg class="art" viewBox="0 0 800 440" role="img" aria-label="Woman taking her supplement with water in a bright kitchen">
+      <!-- TROCAR IMAGEM: rotina — preencha IMAGENS.rotina no script
+           ou substitua este <svg class="art"> por <img class="art" src="..." alt="..."> -->
+      <svg class="art" data-img="rotina" viewBox="0 0 800 440" alt="Woman taking her supplement with water in a bright kitchen">
         <rect width="800" height="440" fill="#fbeadb"/>
         <rect x="470" y="36" width="280" height="210" rx="14" fill="#fff3dc" stroke="#e8cfa8" stroke-width="6"/>
         <path d="M610 42v198M476 140h268" stroke="#e8cfa8" stroke-width="6"/>
@@ -574,7 +614,9 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
       </div>
     </div>
     <figure class="fig">
-      <svg class="art" viewBox="0 0 900 400" role="img" aria-label="Official AlkaBurn package bundles">
+      <!-- TROCAR IMAGEM: pacotes — preencha IMAGENS.pacotes no script
+           ou substitua este <svg class="art"> por <img class="art" src="..." alt="..."> -->
+      <svg class="art" data-img="pacotes" viewBox="0 0 900 400" alt="Official AlkaBurn package bundles">
         <rect width="900" height="400" fill="#fbf3e7"/>
         <ellipse cx="160" cy="330" rx="110" ry="18" fill="#e8d8bd"/>
         <ellipse cx="450" cy="336" rx="160" ry="22" fill="#e8d8bd"/>
@@ -608,7 +650,9 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 
     <h2 id="verdict">Final Verdict: Is AlkaBurn™ Worth It?</h2>
     <figure class="fig">
-      <svg class="art" viewBox="0 0 800 440" role="img" aria-label="Couple walking through an autumn park">
+      <!-- TROCAR IMAGEM: casal — preencha IMAGENS.casal no script
+           ou substitua este <svg class="art"> por <img class="art" src="..." alt="..."> -->
+      <svg class="art" data-img="casal" viewBox="0 0 800 440" alt="Couple walking through an autumn park">
         <defs><linearGradient id="cSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fce3b8"/><stop offset="1" stop-color="#f6c98e"/></linearGradient></defs>
         <rect width="800" height="440" fill="url(#cSky)"/>
         <circle cx="400" cy="150" r="60" fill="#ffedb8" opacity=".9"/>
@@ -638,7 +682,8 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
     <p>After looking at it from every angle, AlkaBurn™ comes across as a well-positioned, easy-to-use metabolism formula. It focuses on the three things most people struggle with — a slower burn, low energy and persistent cravings — and it is backed by a generous guarantee and strong multi-bottle pricing.</p>
     <p>It will not replace a balanced plate or a daily walk, and it is not meant to. But if you are already trying to make healthier choices and feel like your body is not meeting you halfway, AlkaBurn™ is a sensible, low-risk way to give it some extra support.</p>
     <div class="verdict">
-      <span class="vb-wrap"><svg class="vb" viewBox="0 0 120 210"><use href="#bottle"/></svg></span>
+      <!-- TROCAR IMAGEM: garrafa (veredito) — usa IMAGENS.garrafa automaticamente -->
+      <svg class="vb" data-img="garrafa" viewBox="0 0 120 210" alt="AlkaBurn bottle"><use href="#bottle"/></svg>
       <div style="flex:1;min-width:220px">
         <span class="stars"><svg class="ic"><use href="#star"/></svg><svg class="ic"><use href="#star"/></svg><svg class="ic"><use href="#star"/></svg><svg class="ic"><use href="#star"/></svg><svg class="ic"><use href="#star"/></svg> <span class="stars-txt"><b>4.8 / 5</b> overall</span></span>
         <h3>Our pick for daily metabolism support</h3>
@@ -662,7 +707,7 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
     </div>
   </article>
 
-  <!-- ======= SIDEBAR ======= -->
+  <!-- ======= BARRA LATERAL ======= -->
   <aside class="side">
     <nav class="toc" aria-label="In this article">
       <h4>In this article</h4>
@@ -681,7 +726,8 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
       </ol>
     </nav>
     <div class="offer">
-      <svg viewBox="0 0 120 210"><use href="#bottle"/></svg>
+      <!-- TROCAR IMAGEM: garrafa (card lateral) — usa IMAGENS.garrafa automaticamente -->
+      <svg data-img="garrafa" viewBox="0 0 120 210" alt="AlkaBurn bottle"><use href="#bottle"/></svg>
       <h4>Save up to $780 today</h4>
       <p>As low as $49 per bottle with free shipping on the 6-bottle package.</p>
       <a class="btn btn-light btn-sm btn-block" href="https://entrynutrition.com/Get-AlkaBurn">Check Availability →</a>
@@ -689,7 +735,7 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
   </aside>
 </main>
 
-<!-- ======= FOOTER ======= -->
+<!-- ======= RODAPÉ ======= -->
 <footer class="ft">
   <div class="wrap ft-in">
     <span class="logo">Alka<b>Burn</b>™ Review</span>
@@ -699,9 +745,10 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
   </div>
 </footer>
 
-<!-- ======= PURCHASE TOAST ======= -->
+<!-- ======= TOAST DE COMPRA ======= -->
 <div class="toast" id="toast" role="status" aria-live="polite">
-  <svg viewBox="0 0 120 210"><use href="#bottle"/></svg>
+  <!-- TROCAR IMAGEM: garrafa (toast) — usa IMAGENS.garrafa automaticamente -->
+  <svg data-img="garrafa" viewBox="0 0 120 210" alt="AlkaBurn bottle"><use href="#bottle"/></svg>
   <div>
     <p class="t1"><strong id="tName">Daniel K.</strong> <span id="tFrom">from Columbus, OH</span></p>
     <p class="t2" id="tPkg">purchased 3 bottles of AlkaBurn™</p>
@@ -713,13 +760,40 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 
 <script>
 (function(){
-  /* header shadow */
+  /* =====================================================================
+     CONFIGURAÇÃO DE IMAGENS — TROQUE AS IMAGENS AQUI!
+     ---------------------------------------------------------------------
+     Cole o caminho (ex.: "images/foto.jpg") ou a URL (ex.: "https://...")
+     de cada imagem entre as aspas. Deixando "" a ilustração SVG embutida
+     continua aparecendo. Formatos aceitos: .jpg .png .webp .gif .svg
+  ===================================================================== */
+  var IMAGENS = {
+    metabolismo: "",  /* figura da seção "Why Your Metabolism Slows Down" */
+    botanicos:   "",  /* figura da seção "Inside the Formula"             */
+    rotina:      "",  /* figura da seção "How to Use AlkaBurn™"           */
+    pacotes:     "",  /* figura da seção "Price & Where to Buy"           */
+    casal:       "",  /* figura da seção "Final Verdict"                  */
+    garrafa:     ""   /* garrafa do hero, card lateral, veredito e toast  */
+  };
+
+  /* Substitui automaticamente cada SVG marcado com data-img pela sua imagem */
+  document.querySelectorAll('[data-img]').forEach(function(el){
+    var url = IMAGENS[el.getAttribute('data-img')];
+    if(!url){ return; }
+    var img = document.createElement('img');
+    img.src = url;
+    img.alt = el.getAttribute('alt') || '';
+    img.className = el.getAttribute('class') || '';
+    el.parentNode.replaceChild(img, el);
+  });
+
+  /* sombra do header ao rolar */
   var hdr = document.getElementById('hdr');
   window.addEventListener('scroll', function(){
     hdr.classList.toggle('scrolled', window.scrollY > 8);
   }, {passive:true});
 
-  /* FAQ accordion */
+  /* acordeão do FAQ */
   var faqItems = document.querySelectorAll('.faq-item');
   faqItems.forEach(function(item){
     var btn = item.querySelector('.faq-q');
@@ -730,7 +804,7 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
     });
   });
 
-  /* TOC active highlight */
+  /* destaque do sumário conforme a rolagem */
   var tocLinks = document.querySelectorAll('#tocList a');
   var sections = [];
   tocLinks.forEach(function(link){
@@ -747,7 +821,7 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
   window.addEventListener('scroll', setActive, {passive:true});
   setActive();
 
-  /* purchase toast rotation */
+  /* notificações de compra rotativas */
   var buyers = [
     {n:'Daniel K.', f:'from Columbus, OH', p:'purchased 3 bottles of AlkaBurn™', q:'"Easy two-capsule routine. Jeans fit better by week six."', a:'7 min ago · Official store order'},
     {n:'Melissa R.', f:'from Austin, TX', p:'purchased 6 bottles of AlkaBurn™', q:'"My 3 p.m. slump is gone and I stopped grazing after dinner."', a:'12 min ago · Official store order'},
