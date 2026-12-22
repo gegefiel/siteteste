@@ -176,6 +176,71 @@
           "value": "One-time payment (no subscription)"
         }
       ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5",
+        "reviewCount": 4,
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Melissa Roberts"
+          },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "reviewBody": "My afternoon slump is completely gone and I stopped grazing after dinner. Taking AlkaBurn with my morning routine has made such a positive difference in how I feel throughout the day."
+        },
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Priya Sharma"
+          },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "reviewBody": "This pairs so nicely with my daily walks. I feel lighter, more alert, and ordered the 6-bottle package to stay consistent with my wellness goals for months ahead."
+        },
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Hannah Lewis"
+          },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "reviewBody": "I started with two bottles to test it out and was so impressed that I am already ordering more. It is gentle, easy to use, and fits my morning schedule perfectly."
+        },
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Gloria Martinez"
+          },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "reviewBody": "It took a few weeks of consistent use to really notice, but my cravings are so much calmer now. My clothes fit better and I have wonderful steady energy."
+        }
+      ],
       "offers": [
         {
           "@type": "Offer",
@@ -195,7 +260,9 @@
             "@type": "MerchantReturnPolicy",
             "applicableCountry": "US",
             "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-            "merchantReturnDays": 60
+            "merchantReturnDays": 60,
+            "returnMethod": "https://schema.org/ReturnByMail",
+            "returnFees": "https://schema.org/ReturnFeesCustomerResponsibility"
           },
           "shippingDetails": {
             "@type": "OfferShippingDetails",
@@ -207,6 +274,21 @@
             "shippingDestination": {
               "@type": "DefinedRegion",
               "addressCountry": "US"
+            },
+            "deliveryTime": {
+              "@type": "ShippingDeliveryTime",
+              "handlingTime": {
+                "@type": "QuantitativeValue",
+                "minValue": 1,
+                "maxValue": 2,
+                "unitCode": "DAY"
+              },
+              "transitTime": {
+                "@type": "QuantitativeValue",
+                "minValue": 5,
+                "maxValue": 7,
+                "unitCode": "DAY"
+              }
             }
           },
           "url": "https://buygoods.com/secure/checkout.html?account_id=12994&product_codename=PP_AKB2UNITS_AFF&redirect=aHR0cHM6Ly9pbXByb3ZpbmdvdXJoZWFsdGguY29tL2FrYi1hZmYtYnV5LXVwMS8=&aff_id=154&subid5=b2lkPW9mZl83MTM5MDk0JmFpZD1hZmZfNDAyMzczMSZ1aWQ9YmxfMTkyNDUwNg%3D%3D"
@@ -229,7 +311,9 @@
             "@type": "MerchantReturnPolicy",
             "applicableCountry": "US",
             "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-            "merchantReturnDays": 60
+            "merchantReturnDays": 60,
+            "returnMethod": "https://schema.org/ReturnByMail",
+            "returnFees": "https://schema.org/ReturnFeesCustomerResponsibility"
           },
           "shippingDetails": {
             "@type": "OfferShippingDetails",
@@ -241,6 +325,21 @@
             "shippingDestination": {
               "@type": "DefinedRegion",
               "addressCountry": "US"
+            },
+            "deliveryTime": {
+              "@type": "ShippingDeliveryTime",
+              "handlingTime": {
+                "@type": "QuantitativeValue",
+                "minValue": 1,
+                "maxValue": 2,
+                "unitCode": "DAY"
+              },
+              "transitTime": {
+                "@type": "QuantitativeValue",
+                "minValue": 5,
+                "maxValue": 7,
+                "unitCode": "DAY"
+              }
             }
           },
           "url": "https://buygoods.com/secure/checkout.html?account_id=12994&product_codename=PP_AKB6UNITS_AFF&redirect=aHR0cHM6Ly9pbXByb3ZpbmdvdXJoZWFsdGguY29tL2FrYi1hZmYtYnV5LXVwMS8=&aff_id=154&subid5=b2lkPW9mZl83MTM5MDk0JmFpZD1hZmZfNDAyMzczMSZ1aWQ9YmxfMzQ5OTk0Ng%3D%3D"
@@ -263,7 +362,9 @@
             "@type": "MerchantReturnPolicy",
             "applicableCountry": "US",
             "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-            "merchantReturnDays": 60
+            "merchantReturnDays": 60,
+            "returnMethod": "https://schema.org/ReturnByMail",
+            "returnFees": "https://schema.org/ReturnFeesCustomerResponsibility"
           },
           "shippingDetails": {
             "@type": "OfferShippingDetails",
@@ -275,6 +376,21 @@
             "shippingDestination": {
               "@type": "DefinedRegion",
               "addressCountry": "US"
+            },
+            "deliveryTime": {
+              "@type": "ShippingDeliveryTime",
+              "handlingTime": {
+                "@type": "QuantitativeValue",
+                "minValue": 1,
+                "maxValue": 2,
+                "unitCode": "DAY"
+              },
+              "transitTime": {
+                "@type": "QuantitativeValue",
+                "minValue": 5,
+                "maxValue": 7,
+                "unitCode": "DAY"
+              }
             }
           },
           "url": "https://buygoods.com/secure/checkout.html?account_id=12994&product_codename=PP_AKB3UNITS_AFF&redirect=aHR0cHM6Ly9pbXByb3ZpbmdvdXJoZWFsdGguY29tL2FrYi1hZmYtYnV5LXVwMS8=&aff_id=154&subid5=b2lkPW9mZl83MTM5MDk0JmFpZD1hZmZfNDAyMzczMSZ1aWQ9YmxfNjU4Njk0Mw%3D%3D"
