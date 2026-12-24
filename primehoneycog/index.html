@@ -37,14 +37,9 @@
 <meta name="twitter:image" content="https://us-advancedmemorysupport.com/primehoneycog/imagens/honey3b.webp">
 <meta name="twitter:image:alt" content="HoneyCog cognitive support capsules, formerly PrimeHoney">
 
-<!-- Verificações Google Search Console & Bing Webmaster Tools -->
-<meta name="google-site-verification" content="xTZyw2OJVMXzchPm-q3geFJV4WrMTeOfk04uaWpu8p8">
-<meta name="msvalidate.01" content="66D1B7E7186C643E2A217DDCCC805072">
-
 <!-- Resource Hints (Mobile Speed) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://app.clickdefender.com.br" crossorigin>
 <link rel="dns-prefetch" href="https://www.googletagmanager.com">
 <link rel="dns-prefetch" href="https://www.tracxpert.com">
 
@@ -58,10 +53,54 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
 
-<!-- Estilo isolado do bloco #pricing alinhado ao checkout (#0E2759) -->
+<!-- Estilo dos botões CTA e do bloco #pricing alinhados ao checkout (#0E2759) -->
 <style>
-  .review-bar strong, .hero-badge { color-adjust: exact; }
   img { max-width: 100%; }
+
+  /* Botões CTA em seções claras — azul do checkout (#0E2759) */
+  nav .nav-links a.nav-cta,
+  .hero-ctas a.btn-primary,
+  .guarantee a.btn-primary,
+  .faq-cta a.btn-primary {
+    background: #0E2759 !important;
+    color: #FFFFFF !important;
+    border: 2px solid #0E2759 !important;
+    box-shadow: 0 6px 18px rgba(14, 39, 89, 0.25) !important;
+  }
+  nav .nav-links a.nav-cta:hover,
+  nav .nav-links a.nav-cta:focus-visible,
+  .hero-ctas a.btn-primary:hover,
+  .hero-ctas a.btn-primary:focus-visible,
+  .guarantee a.btn-primary:hover,
+  .guarantee a.btn-primary:focus-visible,
+  .faq-cta a.btn-primary:hover,
+  .faq-cta a.btn-primary:focus-visible {
+    background: #153A84 !important;
+    border-color: #153A84 !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 8px 22px rgba(14, 39, 89, 0.35) !important;
+  }
+
+  /* Botões CTA em seções escuras (.bg-dark) e barra fixa (.sticky-bar) — azul com borda clara para alto contraste */
+  .review-cta a.btn-primary,
+  .final-cta a.btn-primary,
+  .sticky-bar a.btn {
+    background: #153A84 !important;
+    color: #FFFFFF !important;
+    border: 2px solid #5D90E8 !important;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28) !important;
+  }
+  .review-cta a.btn-primary:hover,
+  .review-cta a.btn-primary:focus-visible,
+  .final-cta a.btn-primary:hover,
+  .final-cta a.btn-primary:focus-visible,
+  .sticky-bar a.btn:hover,
+  .sticky-bar a.btn:focus-visible {
+    background: #0E2759 !important;
+    border-color: #8DB4F5 !important;
+    color: #FFFFFF !important;
+  }
+
   #pricing {
     padding: 0 0 4rem;
     background: #fff;
@@ -320,7 +359,6 @@
       grid-template-columns: 1fr;
       max-width: 420px;
     }
-    /* No mobile, destaca a melhor oferta (6 potes) no topo */
     .hc-card--featured {
       order: -1;
     }
@@ -358,7 +396,7 @@
       "@type": "WebSite",
       "@id": "https://us-advancedmemorysupport.com/primehoneycog/#website",
       "url": "https://us-advancedmemorysupport.com/primehoneycog/",
-      "name": "HoneyCog™ Official Info &amp; Offer",
+      "name": "HoneyCog™ Official Info & Offer",
       "inLanguage": "en-US",
       "publisher": {
         "@id": "https://us-advancedmemorysupport.com/primehoneycog/#organization"
@@ -534,8 +572,9 @@
 }
 </script>
 
-<!-- ClickDefender mantido no <head> sem defer para preservar a proteção de presell -->
 <script src="https://app.clickdefender.com.br/api/presell/cmy1no0b3000508l0kaxqafpo/script"></script>
+<meta name="google-site-verification" content="xTZyw2OJVMXzchPm-q3geFJV4WrMTeOfk04uaWpu8p8" />
+<meta name="msvalidate.01" content="66D1B7E7186C643E2A217DDCCC805072">
 
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16536078339"></script>
