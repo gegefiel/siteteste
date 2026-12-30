@@ -4,12 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link as="image" fetchpriority="high" href="./images/boostbanner1.webp" rel="preload">
+<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+<link rel="dns-prefetch" href="https://www.googletagmanager.com">
+<link rel="dns-prefetch" href="https://www.googleadservices.com">
+<link rel="dns-prefetch" href="https://app.clickdefender.com.br">
+<link rel="dns-prefetch" href="https://order.wealthpay.io">
 <link data-precedence="next" href="./assets/6d7efe108dc2d26f.css" rel="stylesheet">
 <link data-precedence="next" href="./assets/0070a01ee62b1950.css" rel="stylesheet">
 <link rel="icon" type="image/png" sizes="32x32" href="https://vigorboost.men/boost/imagens/vigor-boost-favicon-32x32.png">
 <link rel="shortcut icon" type="image/png" href="https://vigorboost.men/boost/imagens/vigor-boost-favicon-32x32.png">
 <link rel="apple-touch-icon" href="https://vigorboost.men/boost/imagens/vigor-boost-favicon-32x32.png">
-
 <style>
 .cs-trust-nav{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;padding:12px 16px;background:#fbf4f4;font:600 14px system-ui}
 .cs-trust-nav a{color:#64181e;text-decoration:none}
@@ -19,16 +23,14 @@
 .cs-footer-navigation .cs-trust-nav{background:transparent;padding:14px 0;justify-content:center}
 .cs-footer-navigation .cs-trust-nav a{color:rgba(255,255,255,.82)}
 .cs-footer-navigation .cs-trust-nav a:hover{color:#fff}
-.theme-neusarena{--primary:355 61% 32%;--primary-foreground:0 0% 100%;--secondary:355 62% 16%;--secondary-foreground:0 0% 100%;--accent:354 46% 92%;--accent-foreground:355 62% 16%;--background:0 41% 98%;--foreground:356 61% 10%;--muted:354 32% 94%;--muted-foreground:355 15% 42%;--border:354 28% 88%;--ring:355 61% 32%}
+.theme-neusarena{--primary:355 61% 32%;--primary-foreground:0 0% 100%;--secondary:355 62% 16%;--accent:354 46% 92%;--accent-foreground:355 62% 16%;--background:0 41% 98%;--foreground:356 61% 10%;--muted:354 32% 94%;--muted-foreground:355 15% 42%;--border:354 28% 88%;--ring:355 61% 32%}
 .cv-auto{content-visibility:auto;contain-intrinsic-size:1px 700px}
-
-/* Paleta Vinho (mantendo todas as classes de layout originais) */
-.theme-neusarena [class~="bg-[#00b67a]"],
-.theme-neusarena [class~="bg-[#16a34a]"],
 .theme-neusarena [class~="bg-[#239056]"],
 .theme-neusarena [class~="bg-[#40ab72]"],
 .theme-neusarena [class~="bg-[#45a572]"]{background-color:#852028!important}
-.theme-neusarena [class~="hover:bg-[#15803d]"]:hover{background-color:#64181e!important}
+.theme-neusarena [class~="bg-[#00b67a]"],
+.theme-neusarena [class~="bg-[#16a34a]"]{background-color:#196a3f!important}
+.theme-neusarena [class~="hover:bg-[#15803d]"]:hover{background-color:#14532d!important}
 .theme-neusarena [class~="bg-[#3a9665]"]{background-color:#64181e!important}
 .theme-neusarena [class~="bg-[#3cb775]"]{background-color:#b8666c!important}
 .theme-neusarena [class~="bg-[#f2f9f5]"],
@@ -39,13 +41,11 @@
 .theme-neusarena [class~="bg-[#f6faf8]"]{background-color:#fdf9f9!important}
 .theme-neusarena [class~="bg-[#94d3b2]"]{background-color:#c98f94!important}
 .theme-neusarena [class~="bg-[#3da06b]/80"]{background-color:rgba(100,24,30,.82)!important}
-
 .theme-neusarena [class~="from-[#2c7b51]"]{background-image:linear-gradient(to bottom right,#64181e,#852028,#431014)!important}
 .theme-neusarena [class~="from-[#1a8f4a]"]{background-image:linear-gradient(to bottom right,#852028,#431014)!important}
 .theme-neusarena [class~="from-[#f5faf7]"]{background-image:linear-gradient(to bottom right,#fbf4f4,#f4e1e3,#e6c6c9)!important}
 .theme-neusarena [class~="from-[#f4faf7]"]{background-image:linear-gradient(to bottom,#fbf4f4,#f4e1e3)!important}
 .theme-neusarena [class~="from-[#3ab473]"]{background-image:linear-gradient(to bottom,#bf2e39,#64181e)!important;-webkit-background-clip:text!important;background-clip:text!important}
-
 .theme-neusarena [class~="text-[#0d8a4f]"],
 .theme-neusarena [class~="text-[#31aa69]"],
 .theme-neusarena [class~="text-[#309c63]"],
@@ -65,7 +65,6 @@
 .theme-neusarena [class~="text-[#eef6f2]"]{color:#fbf4f4!important}
 .theme-neusarena [class~="text-[#ceebdc]"]{color:#f4e1e3!important}
 .theme-neusarena [class~="text-[#e7f3ed]"]{color:#f9eeee!important}
-
 .theme-neusarena [class~="border-[#7ecba2]"]{border-color:#d89da2!important}
 .theme-neusarena [class~="border-[#c9e9d8]"],
 .theme-neusarena [class~="border-[#b8e2cc]"],
@@ -80,7 +79,6 @@
 .theme-neusarena [class~="divide-[#c1e5d2]"] > :not([hidden]) ~ :not([hidden]),
 .theme-neusarena [class~="divide-[#bee5d0]"] > :not([hidden]) ~ :not([hidden]){border-color:#e4c2c5!important}
 .theme-neusarena [class*="drop-shadow-"][class*="75,44"]{filter:drop-shadow(0 18px 24px rgba(67,16,20,.18))!important}
-
 .theme-neusarena .cs-guarantee{background:linear-gradient(135deg,#fbf4f4 0%,#f4e1e3 100%)!important;border-color:#e4c2c5!important}
 .theme-neusarena .cs-guarantee-kicker{color:#852028!important}
 .theme-neusarena .cs-guarantee-title{color:#290a0c!important}
@@ -88,390 +86,421 @@
 .theme-neusarena .cs-testi-dot.is-active{background-color:#852028!important}
 .theme-neusarena .cs-testi-dot{background-color:#d8a3a8!important}
 .theme-neusarena .cs-testi-btn{border-color:#c98f94!important;color:#64181e!important}
-.theme-neusarena .cs-testi-btn:hover{background-color:#852028!important;border-color:#852028!important;color:#fff!important}
+.theme-neusarena .cs-testi-btn:hover{background-color:#196a3f!important;border-color:#196a3f!important;color:#fff!important}
 .theme-neusarena .cs-ing-hotspot.is-active,.theme-neusarena .cs-ing-hotspot:hover{border-color:#852028!important;box-shadow:0 0 0 4px rgba(133,32,40,.2)!important}
 .theme-neusarena .cs-ing-hint{background-color:#852028!important;color:#fff!important}
 </style>
-
-<!-- ===== SEO Otimizado Google & Bing ===== -->
 <title>VigorBoost Male Vitality Support | Official Website</title>
-<meta name="description" content=">VigorBoost® is a daily capsule formula designed to support stamina, performance, and confidence — with a simple routine that fits the way you live.">
+<meta name="description" content="VigorBoost® is a daily capsule formula designed to support stamina, performance, and confidence — with a simple routine that fits the way you live.">
 <meta name="keywords" content="Vigor Boost, VigorBoost, VigorBoost supplement, VigorBoost review, VigorBoost capsules, Vigor Boost, Vigor Boost supplement, Vigor Boost review, Vigor Boost capsules, male performance supplement, natural stamina support, male vitality formula, VigorBoost official">
 <meta name="theme-color" content="#431014">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="VigorBoost Editorial Team">
+<meta name="dateModified" content="2026-12-29">
 <link rel="canonical" href="https://vigorboost.men/1boost1/">
 <link rel="alternate" hreflang="en" href="https://vigorboost.men/1boost1/">
 <link rel="alternate" hreflang="x-default" href="https://vigorboost.men/1boost1/">
-
 <meta property="og:type" content="product">
 <meta property="og:site_name" content="VigorBoost">
 <meta property="og:title" content="VigorBoost | Natural Male Performance Support | Special Discount">
 <meta property="og:description" content="VigorBoost is a natural dietary supplement crafted to support male vitality, stamina, and performance. See today's promotional pricing with a 90-day guarantee.">
 <meta property="og:url" content="https://vigorboost.men/1boost1/">
 <meta property="og:image" content="https://vigorboost.men/1boost1/images/boostbanner1.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="VigorBoost male vitality support capsules">
 <meta property="og:locale" content="en_US">
-
+<meta property="og:updated_time" content="2026-12-29T00:00:00-03:00">
+<meta property="product:price:amount" content="79.00">
+<meta property="product:price:currency" content="USD">
+<meta property="product:availability" content="in stock">
+<meta property="product:retailer:item_id" content="VIGORBOOST-CAPS">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="VigorBoost | Natural Male Performance Support | Special Discount">
 <meta name="twitter:description" content="VigorBoost is a natural dietary supplement crafted to support male vitality, stamina, and performance. See today's promotional pricing with a 90-day guarantee.">
 <meta name="twitter:image" content="https://vigorboost.men/1boost1/images/boostbanner1.webp">
-
+<meta name="twitter:label1" content="Price">
+<meta name="twitter:data1" content="From $79.00 USD">
+<meta name="twitter:label2" content="Guarantee">
+<meta name="twitter:data2" content="90-Day Money-Back Guarantee">
 <meta name="google-site-verification" content="UvbvFJwT7pYCK5zFbbLRa9yDBy4eEjWOg_MC-gozkR4" />
 <meta name="msvalidate.01" content="66D1B7E7186C643E2A217DDCCC805072">
-
-<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16536078339"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'AW-16536078339');
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'AW-16536078339');
 </script>
-
-<!-- TRACKER -->
-<script src="https://app.clickdefender.com.br/api/presell/cmxfdjkqg000008jtbp1h6cip/script"></script>
-
-<!-- Schema.org Estruturado (Listagem de Comerciante Google Corrigida) -->
+<script defer src="https://app.clickdefender.com.br/api/presell/cmxfdjkqg000008jtbp1h6cip/script"></script>
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "WebSite",
-   "@id": "https://vigorboost.men/1boost1/#website",
-   "url": "https://vigorboost.men/1boost1/",
-   "name": "VigorBoost",
-   "publisher": {
-    "@id": "https://vigorboost.men/1boost1/#publisher"
-   },
-   "inLanguage": "en"
-  },
-  {
-   "@type": "Organization",
-   "@id": "https://vigorboost.men/1boost1/#publisher",
-   "name": "vigorboost.men",
-   "url": "https://vigorboost.men/1boost1/",
-   "email": "contact@vigorboost.men"
-  },
-  {
-   "@type": "WebPage",
-   "@id": "https://vigorboost.men/1boost1/#webpage",
-   "url": "https://vigorboost.men/1boost1/",
-   "name": "VigorBoost | Natural Male Performance Support | Special Discount",
-   "description": "VigorBoost is a natural dietary supplement crafted to support male vitality, stamina, and performance. Discover today's special pricing with a 90-day guarantee.",
-   "keywords": "VigorBoost, VigorBoost supplement, VigorBoost review, VigorBoost capsules, Vigor Boost, Vigor Boost supplement, Vigor Boost review, Vigor Boost capsules, male performance supplement, natural stamina support, male vitality formula, VigorBoost official",
-   "isPartOf": {
-    "@id": "https://vigorboost.men/1boost1/#website"
-   },
-   "about": {
-    "@id": "https://vigorboost.men/1boost1/#product"
-   },
-   "mainEntity": {
-    "@id": "https://vigorboost.men/1boost1/#product"
-   },
-   "datePublished": "2026-12-06",
-   "dateModified": "2026-12-29",
-   "inLanguage": "en",
-   "hasPart": [
-    {
-     "@id": "https://vigorboost.men/1boost1/#faq"
-    }
-   ]
-  },
-  {
-   "@type": "Product",
-   "@id": "https://vigorboost.men/1boost1/#product",
-   "name": "VigorBoost - Natural Male Performance Support",
-   "description": "VigorBoost is a natural dietary supplement in capsule form combining traditional botanical extracts, formulated to support male vitality and performance as part of a daily wellness routine.",
-   "sku": "VIGORBOOST-CAPS",
-   "image": [
-    "https://vigorboost.men/1boost1/images/boostbanner1.webp",
-    "https://vigorboost.men/1boost1/images/herobooster.webp",
-    "https://vigorboost.men/1boost1/images/people-2.1booster.webp"
-   ],
-   "brand": {
-    "@type": "Brand",
-    "name": "VigorBoost"
-   },
-   "category": "Dietary Supplement",
-   "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5",
-    "bestRating": "5",
-    "worstRating": "1",
-    "ratingCount": "4",
-    "reviewCount": "4"
-   },
-   "review": [
-    {
-     "@type": "Review",
-     "author": {
-      "@type": "Person",
-      "name": "Richard H."
-     },
-     "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": "5",
-      "bestRating": "5"
-     },
-     "reviewBody": "I was skeptical at first, but within two weeks I noticed a real difference in my daily performance and stamina. My wife even commented on my improved confidence without me saying a word. It has become a staple in my daily routine."
-    },
-    {
-     "@type": "Review",
-     "author": {
-      "@type": "Person",
-      "name": "James P."
-     },
-     "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": "5",
-      "bestRating": "5"
-     },
-     "reviewBody": "My biggest issue was stamina during long days. After about 10 days of using VigorBoost, I was staying energized longer and lasting way more than I expected. I highly recommend the 3 bottle kit for the best results."
-    },
-    {
-     "@type": "Review",
-     "author": {
-      "@type": "Person",
-      "name": "Michael S."
-     },
-     "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": "5",
-      "bestRating": "5"
-     },
-     "reviewBody": "I noticed a difference in just 5 days. I felt fuller and heavier, and my overall endurance improved significantly. It is a natural way to support my performance without any unwanted side effects."
-    },
-    {
-     "@type": "Review",
-     "author": {
-      "@type": "Person",
-      "name": "Thomas P."
-     },
-     "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": "5",
-      "bestRating": "5"
-     },
-     "reviewBody": "Even at 62, I am feeling a consistent level of vitality again. It is not a fluke; the results have been steady since I started. I feel more ready for physical activity than I have in years."
-    }
-   ],
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "1 Bottle (30 Day Supply)",
-     "url": "https://order.wealthpay.io/xbhdoacvt16u?hid=b2lkPW9mZl8yMjc4OTkxJmFpZD1hZmZfNDAyMzczMSZ1aWQ9YmxfMDMzMDE3Ng%3D%3D&affid=aff_4023731",
-     "priceCurrency": "USD",
-     "price": "79.00",
-     "priceValidUntil": "2027-12-31",
-     "itemCondition": "https://schema.org/NewCondition",
-     "availability": "https://schema.org/InStock",
-     "shippingDetails": {
-      "@type": "OfferShippingDetails",
-      "shippingRate": {
-       "@type": "MonetaryAmount",
-       "value": "0.00",
-       "currency": "USD"
-      },
-      "shippingDestination": {
-       "@type": "DefinedRegion",
-       "addressCountry": "US"
-      },
-      "deliveryTime": {
-       "@type": "ShippingDeliveryTime",
-       "handlingTime": {
-        "@type": "QuantitativeValue",
-        "minValue": 0,
-        "maxValue": 1,
-        "unitCode": "DAY"
-       },
-       "transitTime": {
-        "@type": "QuantitativeValue",
-        "minValue": 3,
-        "maxValue": 7,
-        "unitCode": "DAY"
-       }
-      }
-     },
-     "hasMerchantReturnPolicy": {
-      "@type": "MerchantReturnPolicy",
-      "applicableCountry": "US",
-      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-      "merchantReturnDays": 90,
-      "returnMethod": "https://schema.org/ReturnByMail",
-      "returnFees": "https://schema.org/FreeReturn"
-     }
-    },
-    {
-     "@type": "Offer",
-     "name": "2 Bottles (60 Day Supply)",
-     "url": "https://order.wealthpay.io/xbhdoacvt16u?hid=b2lkPW9mZl8yMjc4OTkxJmFpZD1hZmZfNDAyMzczMSZ1aWQ9YmxfMDMzMDE3Ng%3D%3D&affid=aff_4023731",
-     "priceCurrency": "USD",
-     "price": "89.00",
-     "priceValidUntil": "2027-12-31",
-     "itemCondition": "https://schema.org/NewCondition",
-     "availability": "https://schema.org/InStock",
-     "shippingDetails": {
-      "@type": "OfferShippingDetails",
-      "shippingRate": {
-       "@type": "MonetaryAmount",
-       "value": "0.00",
-       "currency": "USD"
-      },
-      "shippingDestination": {
-       "@type": "DefinedRegion",
-       "addressCountry": "US"
-      },
-      "deliveryTime": {
-       "@type": "ShippingDeliveryTime",
-       "handlingTime": {
-        "@type": "QuantitativeValue",
-        "minValue": 0,
-        "maxValue": 1,
-        "unitCode": "DAY"
-       },
-       "transitTime": {
-        "@type": "QuantitativeValue",
-        "minValue": 3,
-        "maxValue": 7,
-        "unitCode": "DAY"
-       }
-      }
-     },
-     "hasMerchantReturnPolicy": {
-      "@type": "MerchantReturnPolicy",
-      "applicableCountry": "US",
-      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-      "merchantReturnDays": 90,
-      "returnMethod": "https://schema.org/ReturnByMail",
-      "returnFees": "https://schema.org/FreeReturn"
-     }
-    },
-    {
-     "@type": "Offer",
-     "name": "3 Bottles (90 Day Supply)",
-     "url": "https://order.wealthpay.io/xbhdoacvt16u?hid=b2lkPW9mZl8yMjc4OTkxJmFpZD1hZmZfNDAyMzczMSZ1aWQ9YmxfMDMzMDE3Ng%3D%3D&affid=aff_4023731",
-     "priceCurrency": "USD",
-     "price": "99.00",
-     "priceValidUntil": "2027-12-31",
-     "itemCondition": "https://schema.org/NewCondition",
-     "availability": "https://schema.org/InStock",
-     "shippingDetails": {
-      "@type": "OfferShippingDetails",
-      "shippingRate": {
-       "@type": "MonetaryAmount",
-       "value": "0.00",
-       "currency": "USD"
-      },
-      "shippingDestination": {
-       "@type": "DefinedRegion",
-       "addressCountry": "US"
-      },
-      "deliveryTime": {
-       "@type": "ShippingDeliveryTime",
-       "handlingTime": {
-        "@type": "QuantitativeValue",
-        "minValue": 0,
-        "maxValue": 1,
-        "unitCode": "DAY"
-       },
-       "transitTime": {
-        "@type": "QuantitativeValue",
-        "minValue": 3,
-        "maxValue": 7,
-        "unitCode": "DAY"
-       }
-      }
-     },
-     "hasMerchantReturnPolicy": {
-      "@type": "MerchantReturnPolicy",
-      "applicableCountry": "US",
-      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-      "merchantReturnDays": 90,
-      "returnMethod": "https://schema.org/ReturnByMail",
-      "returnFees": "https://schema.org/FreeReturn"
-     }
-    }
-   ]
-  },
-  {
-   "@type": "FAQPage",
-   "@id": "https://vigorboost.men/1boost1/#faq",
-   "isPartOf": {
-    "@id": "https://vigorboost.men/1boost1/#webpage"
-   },
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "What is VigorBoost?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "VigorBoost is a natural dietary supplement (capsules) created to support male vitality and performance as part of a daily wellness routine. It was introduced as a replacement for VigorBoost Gummies because there were too many counterfeit products in that format."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How does VigorBoost work?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "VigorBoost provides a blend of natural compounds that your body uses to support blood flow and energy levels. It is a dietary supplement, not a medication, and is not intended to diagnose, treat, cure or prevent any disease. Individual results may vary."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Is VigorBoost safe for me?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "VigorBoost is manufactured using natural ingredients. It is not recommended for anyone under 18 or anyone with a known allergy to the ingredients. Always consult with a healthcare professional before starting any new supplement if you have a medical condition."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How and when should I use VigorBoost?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "For the best results, follow the instructions on the official label. Consistency is key to supporting your long term wellness goals. Do not exceed the recommended daily serving."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Can you remind me about the guarantee?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Every VigorBoost order is backed by a 90-day money-back guarantee from the date of purchase. If you are not completely satisfied with the product or your overall experience, simply contact the official vendor for a full refund."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Where can I buy VigorBoost?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "VigorBoost is sold only through the official website and our secure checkout process. It is not sold on Amazon, eBay, Walmart or in physical stores. Choose your kit on this page to ensure you receive the authentic product."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How can I avoid counterfeit VigorBoost offers?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Always order directly from the official VigorBoost website. Unauthorized sellers on Amazon, eBay, or Walmart may carry counterfeit or expired products and often charge higher prices (up to $177 instead of $99 for a 3-bottle kit) without the authentic formula or 90-day guarantee. VigorBoost Gummies was discontinued due to the high number of counterfeit products on the market."
-     }
-    }
-   ]
-  }
- ]
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "WebSite",
+"@id": "https://vigorboost.men/1boost1/#website",
+"url": "https://vigorboost.men/1boost1/",
+"name": "VigorBoost",
+"publisher": {
+"@id": "https://vigorboost.men/1boost1/#publisher"
+},
+"inLanguage": "en"
+},
+{
+"@type": "Organization",
+"@id": "https://vigorboost.men/1boost1/#publisher",
+"name": "vigorboost.men",
+"url": "https://vigorboost.men/1boost1/",
+"email": "contact@vigorboost.men"
+},
+{
+"@type": "BreadcrumbList",
+"@id": "https://vigorboost.men/1boost1/#breadcrumb",
+"itemListElement": [
+{
+"@type": "ListItem",
+"position": 1,
+"name": "Home",
+"item": "https://vigorboost.men/"
+},
+{
+"@type": "ListItem",
+"position": 2,
+"name": "VigorBoost Male Vitality Support",
+"item": "https://vigorboost.men/1boost1/"
+}
+]
+},
+{
+"@type": "WebPage",
+"@id": "https://vigorboost.men/1boost1/#webpage",
+"url": "https://vigorboost.men/1boost1/",
+"name": "VigorBoost | Natural Male Performance Support | Special Discount",
+"description": "VigorBoost is a natural dietary supplement crafted to support male vitality, stamina, and performance. Discover today's special pricing with a 90-day guarantee.",
+"keywords": "VigorBoost, VigorBoost supplement, VigorBoost review, VigorBoost capsules, Vigor Boost, Vigor Boost supplement, Vigor Boost review, Vigor Boost capsules, male performance supplement, natural stamina support, male vitality formula, VigorBoost official",
+"isPartOf": {
+"@id": "https://vigorboost.men/1boost1/#website"
+},
+"about": {
+"@id": "https://vigorboost.men/1boost1/#product"
+},
+"mainEntity": {
+"@id": "https://vigorboost.men/1boost1/#product"
+},
+"breadcrumb": {
+"@id": "https://vigorboost.men/1boost1/#breadcrumb"
+},
+"primaryImageOfPage": {
+"@type": "ImageObject",
+"url": "https://vigorboost.men/1boost1/images/boostbanner1.webp",
+"width": 1200,
+"height": 630
+},
+"speakable": {
+"@type": "SpeakableSpecification",
+"cssSelector": ["h1", "#acc-desc"]
+},
+"datePublished": "2026-12-06",
+"dateModified": "2026-12-29",
+"inLanguage": "en",
+"hasPart": [
+{
+"@id": "https://vigorboost.men/1boost1/#faq"
+}
+]
+},
+{
+"@type": "Product",
+"@id": "https://vigorboost.men/1boost1/#product",
+"name": "VigorBoost - Natural Male Performance Support",
+"description": "VigorBoost is a natural dietary supplement in capsule form combining traditional botanical extracts, formulated to support male vitality and performance as part of a daily wellness routine.",
+"sku": "VIGORBOOST-CAPS",
+"image": [
+"https://vigorboost.men/1boost1/images/boostbanner1.webp",
+"https://vigorboost.men/1boost1/images/herobooster.webp",
+"https://vigorboost.men/1boost1/images/people-2.1booster.webp"
+],
+"brand": {
+"@type": "Brand",
+"name": "VigorBoost"
+},
+"category": "Dietary Supplement",
+"aggregateRating": {
+"@type": "AggregateRating",
+"ratingValue": "5",
+"bestRating": "5",
+"worstRating": "1",
+"ratingCount": "4",
+"reviewCount": "4"
+},
+"review": [
+{
+"@type": "Review",
+"author": {
+"@type": "Person",
+"name": "Richard H."
+},
+"reviewRating": {
+"@type": "Rating",
+"ratingValue": "5",
+"bestRating": "5"
+},
+"reviewBody": "I was skeptical at first, but within two weeks I noticed a real difference in my daily performance and stamina. My wife even commented on my improved confidence without me saying a word. It has become a staple in my daily routine."
+},
+{
+"@type": "Review",
+"author": {
+"@type": "Person",
+"name": "James P."
+},
+"reviewRating": {
+"@type": "Rating",
+"ratingValue": "5",
+"bestRating": "5"
+},
+"reviewBody": "My biggest issue was stamina during long days. After about 10 days of using VigorBoost, I was staying energized longer and lasting way more than I expected. I highly recommend the 3 bottle kit for the best results."
+},
+{
+"@type": "Review",
+"author": {
+"@type": "Person",
+"name": "Michael S."
+},
+"reviewRating": {
+"@type": "Rating",
+"ratingValue": "5",
+"bestRating": "5"
+},
+"reviewBody": "I noticed a difference in just 5 days. I felt fuller and heavier, and my overall endurance improved significantly. It is a natural way to support my performance without any unwanted side effects."
+},
+{
+"@type": "Review",
+"author": {
+"@type": "Person",
+"name": "Thomas P."
+},
+"reviewRating": {
+"@type": "Rating",
+"ratingValue": "5",
+"bestRating": "5"
+},
+"reviewBody": "Even at 62, I am feeling a consistent level of vitality again. It is not a fluke; the results have been steady since I started. I feel more ready for physical activity than I have in years."
+}
+],
+"offers": [
+{
+"@type": "Offer",
+"name": "1 Bottle (30 Day Supply)",
+"url": "https://order.wealthpay.io/xbhdoacvt16u?hid=b2lkPW9mZl8yMjc4OTkxJmFpZD1hZmZfNDAyMzczMSZ1aWQ9YmxfMDMzMDE3Ng%3D%3D&affid=aff_4023731",
+"priceCurrency": "USD",
+"price": "79.00",
+"priceValidUntil": "2027-12-31",
+"itemCondition": "https://schema.org/NewCondition",
+"availability": "https://schema.org/InStock",
+"shippingDetails": {
+"@type": "OfferShippingDetails",
+"shippingRate": {
+"@type": "MonetaryAmount",
+"value": "0.00",
+"currency": "USD"
+},
+"shippingDestination": {
+"@type": "DefinedRegion",
+"addressCountry": "US"
+},
+"deliveryTime": {
+"@type": "ShippingDeliveryTime",
+"handlingTime": {
+"@type": "QuantitativeValue",
+"minValue": 0,
+"maxValue": 1,
+"unitCode": "DAY"
+},
+"transitTime": {
+"@type": "QuantitativeValue",
+"minValue": 3,
+"maxValue": 7,
+"unitCode": "DAY"
+}
+}
+},
+"hasMerchantReturnPolicy": {
+"@type": "MerchantReturnPolicy",
+"applicableCountry": "US",
+"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+"merchantReturnDays": 90,
+"returnMethod": "https://schema.org/ReturnByMail",
+"returnFees": "https://schema.org/FreeReturn"
+}
+},
+{
+"@type": "Offer",
+"name": "2 Bottles (60 Day Supply)",
+"url": "https://order.wealthpay.io/xbhdoacvt16u?hid=b2lkPW9mZl8yMjc4OTkxJmFpZD1hZmZfNDAyMzczMSZ1aWQ9YmxfMDMzMDE3Ng%3D%3D&affid=aff_4023731",
+"priceCurrency": "USD",
+"price": "89.00",
+"priceValidUntil": "2027-12-31",
+"itemCondition": "https://schema.org/NewCondition",
+"availability": "https://schema.org/InStock",
+"shippingDetails": {
+"@type": "OfferShippingDetails",
+"shippingRate": {
+"@type": "MonetaryAmount",
+"value": "0.00",
+"currency": "USD"
+},
+"shippingDestination": {
+"@type": "DefinedRegion",
+"addressCountry": "US"
+},
+"deliveryTime": {
+"@type": "ShippingDeliveryTime",
+"handlingTime": {
+"@type": "QuantitativeValue",
+"minValue": 0,
+"maxValue": 1,
+"unitCode": "DAY"
+},
+"transitTime": {
+"@type": "QuantitativeValue",
+"minValue": 3,
+"maxValue": 7,
+"unitCode": "DAY"
+}
+}
+},
+"hasMerchantReturnPolicy": {
+"@type": "MerchantReturnPolicy",
+"applicableCountry": "US",
+"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+"merchantReturnDays": 90,
+"returnMethod": "https://schema.org/ReturnByMail",
+"returnFees": "https://schema.org/FreeReturn"
+}
+},
+{
+"@type": "Offer",
+"name": "3 Bottles (90 Day Supply)",
+"url": "https://order.wealthpay.io/xbhdoacvt16u?hid=b2lkPW9mZl8yMjc4OTkxJmFpZD1hZmZfNDAyMzczMSZ1aWQ9YmxfMDMzMDE3Ng%3D%3D&affid=aff_4023731",
+"priceCurrency": "USD",
+"price": "99.00",
+"priceValidUntil": "2027-12-31",
+"itemCondition": "https://schema.org/NewCondition",
+"availability": "https://schema.org/InStock",
+"shippingDetails": {
+"@type": "OfferShippingDetails",
+"shippingRate": {
+"@type": "MonetaryAmount",
+"value": "0.00",
+"currency": "USD"
+},
+"shippingDestination": {
+"@type": "DefinedRegion",
+"addressCountry": "US"
+},
+"deliveryTime": {
+"@type": "ShippingDeliveryTime",
+"handlingTime": {
+"@type": "QuantitativeValue",
+"minValue": 0,
+"maxValue": 1,
+"unitCode": "DAY"
+},
+"transitTime": {
+"@type": "QuantitativeValue",
+"minValue": 3,
+"maxValue": 7,
+"unitCode": "DAY"
+}
+}
+},
+"hasMerchantReturnPolicy": {
+"@type": "MerchantReturnPolicy",
+"applicableCountry": "US",
+"returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+"merchantReturnDays": 90,
+"returnMethod": "https://schema.org/ReturnByMail",
+"returnFees": "https://schema.org/FreeReturn"
+}
+}
+]
+},
+{
+"@type": "FAQPage",
+"@id": "https://vigorboost.men/1boost1/#faq",
+"isPartOf": {
+"@id": "https://vigorboost.men/1boost1/#webpage"
+},
+"mainEntity": [
+{
+"@type": "Question",
+"name": "What is VigorBoost?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "VigorBoost is a natural dietary supplement (capsules) created to support male vitality and performance as part of a daily wellness routine. It was introduced as a replacement for VigorBoost Gummies because there were too many counterfeit products in that format."
+}
+},
+{
+"@type": "Question",
+"name": "How does VigorBoost work?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "VigorBoost provides a blend of natural compounds that your body uses to support blood flow and energy levels. It is a dietary supplement, not a medication, and is not intended to diagnose, treat, cure or prevent any disease. Individual results may vary."
+}
+},
+{
+"@type": "Question",
+"name": "Is VigorBoost safe for me?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "VigorBoost is manufactured using natural ingredients. It is not recommended for anyone under 18 or anyone with a known allergy to the ingredients. Always consult with a healthcare professional before starting any new supplement if you have a medical condition."
+}
+},
+{
+"@type": "Question",
+"name": "How and when should I use VigorBoost?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "For the best results, follow the instructions on the official label. Consistency is key to supporting your long term wellness goals. Do not exceed the recommended daily serving."
+}
+},
+{
+"@type": "Question",
+"name": "Can you remind me about the guarantee?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Every VigorBoost order is backed by a 90-day money-back guarantee from the date of purchase. If you are not completely satisfied with the product or your overall experience, simply contact the official vendor for a full refund."
+}
+},
+{
+"@type": "Question",
+"name": "Where can I buy VigorBoost?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "VigorBoost is sold only through the official website and our secure checkout process. It is not sold on Amazon, eBay, Walmart or in physical stores. Choose your kit on this page to ensure you receive the authentic product."
+}
+},
+{
+"@type": "Question",
+"name": "How can I avoid counterfeit VigorBoost offers?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Always order directly from the official VigorBoost website. Unauthorized sellers on Amazon, eBay, or Walmart may carry counterfeit or expired products and often charge higher prices (up to $177 instead of $99 for a 3-bottle kit) without the authentic formula or 90-day guarantee. VigorBoost Gummies was discontinued due to the high number of counterfeit products on the market."
+}
+}
+]
+}
+]
 }
 </script>
 </head>
-
 <body class="__variable_0d7163 __variable_646807 __variable_3c557b font-sans">
 <main id="main-content" class="theme-neusarena min-h-screen bg-background text-foreground">
-
-<!-- Hero & Product Overview -->
 <section aria-label="Product Overview" class="mx-auto max-w-[1200px] px-4 py-8 sm:py-12">
 <div class="grid gap-10 lg:grid-cols-2 lg:gap-12">
-
-<!-- Coluna Esquerda: Galeria, Métricas e Destaque -->
 <div>
 <div>
 <div class="relative aspect-square overflow-hidden rounded-[16px] border border-border bg-white">
@@ -498,7 +527,6 @@
 </button>
 </div>
 </div>
-
 <div class="mt-6 rounded-[14px] border border-border bg-white px-3 py-5">
 <div class="grid grid-cols-2 gap-y-5 divide-border sm:grid-cols-4 sm:divide-x">
 <div class="flex flex-col items-center px-2 text-center">
@@ -519,7 +547,6 @@
 </div>
 </div>
 </div>
-
 <div class="mt-6 rounded-[16px] border border-border bg-white p-5 shadow-sm">
 <div class="flex items-center gap-3">
 <div class="relative h-12 w-12 flex-shrink-0 overflow-hidden rounded-full bg-muted">
@@ -539,17 +566,15 @@ VERIFIED
 <svg aria-hidden="true" class="h-4 w-4 text-[#f5a623]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
 <svg aria-hidden="true" class="h-4 w-4 text-[#f5a623]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
 <svg aria-hidden="true" class="h-4 w-4 text-[#f5a623]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-<svg aria-hidden="true" class="h-4 w-4 text-[#f5a623]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg aria-hidden="true" class="h-4 w-4 text-[#f5a623]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69......</svg>
 </span>
 <span class="text-xs font-semibold text-muted-foreground">Consistent daily vitality</span>
 </div>
 </div>
 </div>
-<p class="mt-3 text-sm leading-relaxed text-muted-foreground">“Adding VigorBoost capsules to my daily wellness routine made a clear difference in stamina, firmness, and everyday confidence. It supports my energy levels naturally without disrupting my day.”</p>
+<p class="mt-3 text-sm leading-relaxed text-muted-foreground">"Adding VigorBoost capsules to my daily wellness routine made a clear difference in stamina, firmness, and everyday confidence. It supports my energy levels naturally without disrupting my day."</p>
 </div>
 </div>
-
-<!-- Coluna Direita: Headline, Benefícios, CTA e Accordions -->
 <div>
 <div class="mx-auto flex max-w-[1200px] flex-wrap items-center justify-center gap-x-3 gap-y-1.5 px-4 py-2.5 sm:py-3" style="display:flex;align-items:center;flex-wrap:wrap;padding:0px;justify-content:flex-start;margin-bottom:10px;">
 <span aria-label="Rated 5 out of 5 stars" class="flex items-center gap-[3px]">
@@ -562,9 +587,7 @@ VERIFIED
 <p class="font-display text-base font-extrabold tracking-tight text-primary-foreground sm:text-lg" style="color: hsl(var(--secondary));">Excellent</p>
 <p class="font-normal text-sm" style="color: hsl(var(--secondary));">Rated 4.8 Excellent · 28,000+ Verified Reviews</p>
 </div>
-
 <h1 class="mt-2 font-display text-4xl font-extrabold leading-[1.08] tracking-tight text-secondary sm:text-5xl">VigorBoost: Natural Male Performance Support &amp; Daily Vitality</h1>
-
 <div class="mt-5">
 <div class="flex items-center gap-3">
 <div role="progressbar" aria-valuenow="93" aria-valuemin="0" aria-valuemax="100" aria-label="Current batch allocation 93% claimed" class="h-3 flex-1 overflow-hidden rounded-full bg-muted">
@@ -574,7 +597,6 @@ VERIFIED
 </div>
 <p class="mt-1 text-xs text-muted-foreground">Current production batch is nearly allocated due to strong demand.</p>
 </div>
-
 <div class="mt-5 grid grid-cols-1 gap-2 sm:grid-cols-2">
 <div class="flex items-center gap-2.5 rounded-[10px] border border-border bg-white px-3 py-2.5 shadow-sm">
 <span class="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-[#c0463f]"><svg aria-hidden="true" class="h-3 w-3 text-white" fill="none" stroke="currentColor" stroke-width="3.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
@@ -601,8 +623,6 @@ VERIFIED
 <span class="text-sm font-semibold text-secondary">Circulatory Support</span>
 </div>
 </div>
-
-<!-- CTA Semântico -->
 <div class="mt-6">
 <a role="button" aria-label="Claim VigorBoost Discount Now" class="inline-flex items-center justify-center gap-2 rounded-[10px] bg-[#16a34a] px-8 py-4 font-display text-base sm:text-lg font-extrabold tracking-tight text-white shadow-lg transition-all hover:scale-[1.02] hover:bg-[#15803d] hover:shadow-xl w-full" href="https://order.wealthpay.io/xbhdoacvt16u?hid=b2lkPW9mZl8yMjc4OTkxJmFpZD1hZmZfNDAyMzczMSZ1aWQ9YmxfMDMzMDE3Ng%3D%3D&amp;affid=aff_4023731" rel="nofollow sponsored noopener" target="_self">
 CLAIM MY DISCOUNT NOW
@@ -610,8 +630,6 @@ CLAIM MY DISCOUNT NOW
 </a>
 <p class="mt-2 text-center text-xs font-semibold text-muted-foreground">90-Day Money-Back Guarantee · Free US Shipping</p>
 </div>
-
-<!-- Accordions de Produto -->
 <div class="mt-6">
 <div class="divide-y divide-border rounded-[14px] border border-border bg-white">
 <div>
@@ -623,14 +641,13 @@ CLAIM MY DISCOUNT NOW
 <div class="overflow-hidden">
 <div class="px-5 pb-5 text-sm leading-relaxed text-muted-foreground space-y-3">
 <p><strong>VigorBoost</strong> is a natural dietary supplement in capsule form created to support male vitality, firmness, and overall performance as part of a daily wellness routine.</p>
-<p>Developed for men who want to maintain confidence and physical readiness through a balanced, plant-based approach, <strong>VigorBoost capsules</strong> work alongside your body’s natural processes to support healthy blood flow and energy levels.</p>
+<p>Developed for men who want to maintain confidence and physical readiness through a balanced, plant-based approach, <strong>VigorBoost capsules</strong> work alongside your body's natural processes to support healthy blood flow and energy levels.</p>
 <p class="font-semibold text-secondary">Stronger stamina. Steadier energy. Balanced daily confidence.</p>
 <p>Make this <strong>male vitality formula</strong> a consistent part of your routine to feel your best when it matters most.</p>
 </div>
 </div>
 </div>
 </div>
-
 <div>
 <button type="button" aria-expanded="false" aria-controls="acc-why" class="flex w-full items-center justify-between gap-3 px-5 py-4 text-left">
 <span class="font-display text-base font-bold tracking-tight text-secondary">Who Is VigorBoost Made For?</span>
@@ -651,7 +668,6 @@ CLAIM MY DISCOUNT NOW
 </div>
 </div>
 </div>
-
 <div>
 <button type="button" aria-expanded="false" aria-controls="acc-benefits" class="flex w-full items-center justify-between gap-3 px-5 py-4 text-left">
 <span class="font-display text-base font-bold tracking-tight text-secondary">Core Daily Benefits</span>
@@ -667,7 +683,7 @@ CLAIM MY DISCOUNT NOW
 </li>
 <li class="flex gap-2">
 <svg aria-hidden="true" class="mt-0.5 h-5 w-5 flex-shrink-0 text-primary" fill="currentColor" viewBox="0 0 20 20"><path clip-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" fill-rule="evenodd"></path></svg>
-<span><strong>Natural Vitality</strong> — maintain your body’s natural processes with traditional botanical extracts</span>
+<span><strong>Natural Vitality</strong> — maintain your body's natural processes with traditional botanical extracts</span>
 </li>
 <li class="flex gap-2">
 <svg aria-hidden="true" class="mt-0.5 h-5 w-5 flex-shrink-0 text-primary" fill="currentColor" viewBox="0 0 20 20"><path clip-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" fill-rule="evenodd"></path></svg>
@@ -686,7 +702,6 @@ CLAIM MY DISCOUNT NOW
 </div>
 </div>
 </div>
-
 <div>
 <button type="button" aria-expanded="false" aria-controls="acc-usage" class="flex w-full items-center justify-between gap-3 px-5 py-4 text-left">
 <span class="font-display text-base font-bold tracking-tight text-secondary">Suggested Daily Routine</span>
@@ -702,7 +717,6 @@ CLAIM MY DISCOUNT NOW
 </div>
 </div>
 </div>
-
 <div>
 <button type="button" aria-expanded="false" aria-controls="acc-guarantee" class="flex w-full items-center justify-between gap-3 px-5 py-4 text-left">
 <span class="font-display text-base font-bold tracking-tight text-secondary">90-Day Risk-Free Policy</span>
@@ -723,8 +737,6 @@ CLAIM MY DISCOUNT NOW
 </div>
 </div>
 </section>
-
-<!-- Logos & Survey Stats -->
 <section aria-label="Media Mentions and Customer Survey" class="cv-auto">
 <div class="border-y border-border bg-white py-6">
 <p class="text-center text-xs font-bold uppercase tracking-[0.25em] text-muted-foreground">Featured Wellness Topics On</p>
@@ -741,7 +753,6 @@ CLAIM MY DISCOUNT NOW
 </div>
 </div>
 </div>
-
 <div class="relative overflow-hidden bg-gradient-to-br from-[#2c7b51] via-[#348e5e] to-[#216240] py-12 sm:py-16">
 <div aria-hidden="true" class="pointer-events-none absolute inset-0" style="background:radial-gradient(600px 300px at 15% 0%, rgba(255,255,255,0.10), transparent 70%), radial-gradient(500px 260px at 85% 100%, rgba(255,255,255,0.08), transparent 70%)"></div>
 <div class="relative mx-auto max-w-[1200px] px-4">
@@ -767,14 +778,11 @@ CLAIM MY DISCOUNT NOW
 </div>
 </div>
 </section>
-
-<!-- Depoimentos Visuais & Carrossel -->
 <section aria-label="Customer Stories" class="cv-auto bg-[#f2f9f5] py-12 sm:py-16">
 <div class="mx-auto max-w-[1200px] px-4">
 <h2 class="text-center font-display text-3xl font-extrabold tracking-tight text-secondary sm:text-4xl">Real Stories From Daily VigorBoost Users</h2>
 <p class="mt-2 text-center text-base text-muted-foreground">Verified feedback on VigorBoost capsules</p>
 </div>
-
 <div class="relative mt-8 overflow-hidden">
 <div class="cs-marquee flex w-max gap-1" data-duration="70">
 <div class="relative h-36 w-28 flex-shrink-0 overflow-hidden rounded-[6px] bg-muted sm:h-44 sm:w-36"><img alt="Verified buyer with VigorBoost bottle 1" class="object-cover" decoding="async" loading="lazy" src="./images/proof-boost1.webp" style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"></div>
@@ -795,11 +803,9 @@ CLAIM MY DISCOUNT NOW
 <div class="relative h-36 w-28 flex-shrink-0 overflow-hidden rounded-[6px] bg-muted sm:h-44 sm:w-36"><img alt="Verified buyer with VigorBoost bottle 8" class="object-cover" decoding="async" loading="lazy" src="./images/proof-boost8.webp" style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"></div>
 </div>
 </div>
-
 <div class="cs-testi mx-auto mt-10 max-w-[1200px] px-4">
 <div class="cs-testi-viewport">
 <div class="cs-testi-track" style="transform: translateX(0%);">
-
 <div class="cs-testi-slide">
 <div class="flex h-full flex-col rounded-[14px] border border-border bg-white p-6 shadow-sm">
 <div class="flex items-center gap-2">
@@ -818,7 +824,6 @@ CLAIM MY DISCOUNT NOW
 </div>
 </div>
 </div>
-
 <div class="cs-testi-slide">
 <div class="flex h-full flex-col rounded-[14px] border border-border bg-white p-6 shadow-sm">
 <div class="flex items-center gap-2">
@@ -837,7 +842,6 @@ CLAIM MY DISCOUNT NOW
 </div>
 </div>
 </div>
-
 <div class="cs-testi-slide">
 <div class="flex h-full flex-col rounded-[14px] border border-border bg-white p-6 shadow-sm">
 <div class="flex items-center gap-2">
@@ -856,7 +860,6 @@ CLAIM MY DISCOUNT NOW
 </div>
 </div>
 </div>
-
 <div class="cs-testi-slide">
 <div class="flex h-full flex-col rounded-[14px] border border-border bg-white p-6 shadow-sm">
 <div class="flex items-center gap-2">
@@ -875,7 +878,6 @@ CLAIM MY DISCOUNT NOW
 </div>
 </div>
 </div>
-
 <div class="cs-testi-slide">
 <div class="flex h-full flex-col rounded-[14px] border border-border bg-white p-6 shadow-sm">
 <div class="flex items-center gap-2">
@@ -894,10 +896,8 @@ CLAIM MY DISCOUNT NOW
 </div>
 </div>
 </div>
-
 </div>
 </div>
-
 <div class="cs-testi-nav">
 <div aria-label="Testimonial pages" class="cs-testi-dots" role="tablist">
 <button type="button" class="cs-testi-dot is-active" role="tab" aria-label="Go to testimonials page 1" aria-selected="true"></button>
@@ -914,8 +914,6 @@ CLAIM MY DISCOUNT NOW
 </div>
 </div>
 </section>
-
-<!-- Mecanismo Científico & 4 Pilares -->
 <section aria-label="How VigorBoost Works" class="cv-auto mx-auto max-w-[1200px] px-4 py-14 sm:py-20">
 <div class="flex items-center justify-center gap-3">
 <span class="hidden h-px w-16 bg-[#3cb775] sm:block"></span>
@@ -926,9 +924,8 @@ CLAIM MY DISCOUNT NOW
 <div class="mx-auto mt-6 max-w-[760px] space-y-3 text-center text-base leading-relaxed text-muted-foreground sm:text-lg">
 <p class="font-semibold text-secondary">Peak male vitality relies on healthy blood flow, steady energy levels, and consistent daily nutrition.</p>
 <p>Busy schedules, fatigue, and everyday stress can leave men feeling less energized, affecting firmness, endurance, and overall confidence.</p>
-<p>VigorBoost works together with your body’s natural processes using traditional botanical extracts to support male vitality, stamina, and performance every day.</p>
+<p>VigorBoost works together with your body's natural processes using traditional botanical extracts to support male vitality, stamina, and performance every day.</p>
 </div>
-
 <div class="mt-10 grid gap-6 lg:grid-cols-2">
 <div class="rounded-[20px] bg-[#e8f3ed] p-7 sm:p-8">
 <h3 class="font-display text-2xl font-extrabold tracking-tight text-[#196a3f] sm:text-3xl">Why Quick-Fix Supplements Often Disappoint</h3>
@@ -947,7 +944,6 @@ CLAIM MY DISCOUNT NOW
 </li>
 </ul>
 </div>
-
 <div class="rounded-[20px] bg-gradient-to-br from-[#1a8f4a] to-[#146c39] p-7 shadow-md sm:p-8">
 <h3 class="font-display text-2xl font-extrabold tracking-tight text-white sm:text-3xl">The Four-Stage VigorBoost Support System</h3>
 <ul class="mt-4 divide-y divide-white/25">
@@ -970,12 +966,9 @@ CLAIM MY DISCOUNT NOW
 </ul>
 </div>
 </div>
-
-<!-- Diagrama de 4 Etapas -->
 <div class="relative mt-10 overflow-hidden rounded-[24px] border border-[#c9e9d8] bg-[#eef6f2] px-5 py-10 sm:px-10 sm:py-12">
 <h3 class="relative mx-auto max-w-[780px] text-center font-display text-2xl font-extrabold leading-snug tracking-tight text-[#145331] sm:text-3xl">From Low Energy to Consistent Daily Vitality</h3>
 <p class="relative mx-auto mt-4 max-w-[680px] text-center text-sm leading-relaxed text-[#36604a] sm:text-base">A simple daily routine with VigorBoost helps your body maintain balanced performance, blood flow, and readiness step by step.</p>
-
 <div class="relative mt-16 grid gap-10 lg:grid-cols-4 lg:gap-4">
 <div class="relative flex flex-col items-center text-center">
 <div class="flex h-36 w-36 items-center justify-center overflow-hidden rounded-full border border-[#94d3b2] bg-white shadow-sm sm:h-40 sm:w-40">
@@ -987,7 +980,6 @@ CLAIM MY DISCOUNT NOW
 <svg aria-hidden="true" class="h-7 w-7 text-[#259c5d] rotate-90 lg:rotate-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M13 7l5 5m0 0l-5 5m5-5H6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
 </div>
 </div>
-
 <div class="relative flex flex-col items-center text-center">
 <div class="flex h-36 w-36 items-center justify-center overflow-hidden rounded-full border border-[#94d3b2] bg-white shadow-sm sm:h-40 sm:w-40">
 <img alt="Reduced blood flow and stamina readiness" class="h-full w-full object-cover" decoding="async" height="400" loading="lazy" src="./images/cells.webp" width="400">
@@ -998,7 +990,6 @@ CLAIM MY DISCOUNT NOW
 <svg aria-hidden="true" class="h-7 w-7 text-[#259c5d] rotate-90 lg:rotate-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M13 7l5 5m0 0l-5 5m5-5H6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
 </div>
 </div>
-
 <div class="relative flex flex-col items-center text-center">
 <div class="mb-4 lg:absolute lg:-top-[58px] lg:mb-0">
 <span class="relative inline-block rounded-full bg-[#239056] px-4 py-1.5 text-xs font-extrabold uppercase tracking-wide text-white shadow-md">VigorBoost intervenes here</span>
@@ -1007,12 +998,11 @@ CLAIM MY DISCOUNT NOW
 <img alt="VigorBoost natural botanical capsules supporting blood flow" class="h-full w-full object-cover" decoding="async" height="400" loading="lazy" src="./images/blood.webp" width="400">
 </div>
 <p class="mt-4 font-display text-base font-extrabold tracking-tight text-[#145331]">3. Blood Flow &amp; Energy Supported</p>
-<p class="mt-1.5 max-w-[240px] text-xs leading-relaxed text-[#36604a] sm:text-sm">VigorBoost capsules supply natural compounds that work with your body’s processes.</p>
+<p class="mt-1.5 max-w-[240px] text-xs leading-relaxed text-[#36604a] sm:text-sm">VigorBoost capsules supply natural compounds that work with your body's processes.</p>
 <div class="mt-6 lg:absolute lg:right-[-16px] lg:top-[70px] lg:mt-0">
 <svg aria-hidden="true" class="h-7 w-7 text-[#259c5d] rotate-90 lg:rotate-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M13 7l5 5m0 0l-5 5m5-5H6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
 </div>
 </div>
-
 <div class="relative flex flex-col items-center text-center">
 <div class="flex h-36 w-36 items-center justify-center overflow-hidden rounded-full border border-[#94d3b2] bg-white shadow-sm sm:h-40 sm:w-40">
 <img alt="Consistent male stamina and daily confidence" class="h-full w-full object-cover" decoding="async" height="400" loading="lazy" src="./images/steady.webp" width="400">
@@ -1021,7 +1011,6 @@ CLAIM MY DISCOUNT NOW
 <p class="mt-1.5 max-w-[240px] text-xs leading-relaxed text-[#36604a] sm:text-sm">Daily disposition, endurance, and firmness stay supported for an active lifestyle.</p>
 </div>
 </div>
-
 <div class="relative mx-auto mt-12 flex max-w-[860px] items-center gap-4 rounded-[14px] bg-[#daece2] px-5 py-4">
 <img alt="Male wellness and vitality icon" class="h-12 w-12 flex-shrink-0 rounded-full sm:h-14 sm:w-14" decoding="async" height="200" loading="lazy" src="./images/cell.webp" width="200">
 <span class="hidden h-10 w-px bg-[#94d3b2] sm:block"></span>
@@ -1029,14 +1018,11 @@ CLAIM MY DISCOUNT NOW
 </div>
 </div>
 </section>
-
-<!-- Grid de 6 Benefícios -->
 <section aria-label="Key Benefits" class="cv-auto bg-[#eef6f2] py-8 sm:py-20">
 <div class="mx-auto max-w-[1200px] px-4">
 <p class="text-center font-display text-sm font-extrabold uppercase tracking-[0.3em] text-[#239056]">Daily Wellness Impact</p>
 <h2 class="mt-2 text-center font-display text-4xl font-extrabold leading-[1.05] tracking-tight text-[#133624] sm:text-5xl">These Natural Benefits Work Together to Help You</h2>
 <p class="mt-3 text-center text-lg font-semibold italic text-[#2c7b51]">A simple daily habit for long-term male wellness.</p>
-
 <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
 <div class="flex items-center gap-4 rounded-[12px] border border-[#b8e2cc] bg-[#f6faf8] p-5 shadow-sm transition-shadow hover:shadow-md">
 <img alt="Stamina support icon" class="h-24 w-24 flex-shrink-0 sm:h-28 sm:w-28" decoding="async" height="300" loading="lazy" src="./images/lock.png" width="300">
@@ -1045,15 +1031,13 @@ CLAIM MY DISCOUNT NOW
 <p class="mt-1.5 text-sm leading-relaxed text-muted-foreground">Feel more energized and ready for physical activity throughout your busy day.</p>
 </div>
 </div>
-
 <div class="flex items-center gap-4 rounded-[12px] border border-[#b8e2cc] bg-[#f6faf8] p-5 shadow-sm transition-shadow hover:shadow-md">
 <img alt="Natural vitality chart icon" class="h-24 w-24 flex-shrink-0 sm:h-28 sm:w-28" decoding="async" height="300" loading="lazy" src="./images/chart.png" width="300">
 <div>
 <h3 class="font-display text-base font-extrabold tracking-tight text-[#0e291b]">Natural Vitality</h3>
-<p class="mt-1.5 text-sm leading-relaxed text-muted-foreground">Maintain your body’s natural processes with a formula rooted in traditional wellness practices.</p>
+<p class="mt-1.5 text-sm leading-relaxed text-muted-foreground">Maintain your body's natural processes with a formula rooted in traditional wellness practices.</p>
 </div>
 </div>
-
 <div class="flex items-center gap-4 rounded-[12px] border border-[#b8e2cc] bg-[#f6faf8] p-5 shadow-sm transition-shadow hover:shadow-md">
 <img alt="Daily confidence icon" class="h-24 w-24 flex-shrink-0 sm:h-28 sm:w-28" decoding="async" height="300" loading="lazy" src="./images/mobility.png" width="300">
 <div>
@@ -1061,7 +1045,6 @@ CLAIM MY DISCOUNT NOW
 <p class="mt-1.5 text-sm leading-relaxed text-muted-foreground">Support your performance levels so you can feel confident in any situation.</p>
 </div>
 </div>
-
 <div class="flex items-center gap-4 rounded-[12px] border border-[#b8e2cc] bg-[#f6faf8] p-5 shadow-sm transition-shadow hover:shadow-md">
 <img alt="Enhanced disposition icon" class="h-24 w-24 flex-shrink-0 sm:h-28 sm:w-28" decoding="async" height="300" loading="lazy" src="./images/sleep.png" width="300">
 <div>
@@ -1069,7 +1052,6 @@ CLAIM MY DISCOUNT NOW
 <p class="mt-1.5 text-sm leading-relaxed text-muted-foreground">Enjoy a better sense of well-being and readiness for your daily routine.</p>
 </div>
 </div>
-
 <div class="flex items-center gap-4 rounded-[12px] border border-[#b8e2cc] bg-[#f6faf8] p-5 shadow-sm transition-shadow hover:shadow-md">
 <img alt="Circulatory support heart icon" class="h-24 w-24 flex-shrink-0 sm:h-28 sm:w-28" decoding="async" height="300" loading="lazy" src="./images/heart.png" width="300">
 <div>
@@ -1077,7 +1059,6 @@ CLAIM MY DISCOUNT NOW
 <p class="mt-1.5 text-sm leading-relaxed text-muted-foreground">Promote healthy blood flow which is essential for maintaining firmness and vitality.</p>
 </div>
 </div>
-
 <div class="flex items-center gap-4 rounded-[12px] border border-[#b8e2cc] bg-[#f6faf8] p-5 shadow-sm transition-shadow hover:shadow-md">
 <img alt="Physical readiness and energy icon" class="h-24 w-24 flex-shrink-0 sm:h-28 sm:w-28" decoding="async" height="300" loading="lazy" src="./images/energy.png" width="300">
 <div>
@@ -1088,8 +1069,6 @@ CLAIM MY DISCOUNT NOW
 </div>
 </div>
 </section>
-
-<!-- Ingredientes Interativos -->
 <section aria-label="Formula Ingredients" class="cv-auto bg-[#eef6f2] py-14 sm:py-20">
 <div class="mx-auto max-w-[1200px] px-4">
 <h2 class="mt-2 text-center font-display text-3xl font-extrabold tracking-tight text-secondary sm:text-4xl">One-time payment, no hidden subscription</h2>
@@ -1102,17 +1081,15 @@ CLAIM MY DISCOUNT NOW
 <span class="cs-ing-hint"></span>
 </button>
 </div>
-
 <div class="cs-ing-panels mx-auto max-w-[1000px]">
 <div class="cs-ing-panel rounded-[20px] border border-[#c3e6d3] bg-white p-6 shadow-sm sm:p-8" hidden id="cs-panel-premium">
 <h3 class="font-display text-xl font-extrabold tracking-tight text-secondary">Traditional Botanical Extracts</h3>
 <ul class="mt-4 space-y-3">
 <li class="flex items-start gap-2.5"><span class="mt-1 flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-primary p-0.5"><svg aria-hidden="true" class="h-3 w-3 text-white" fill="none" stroke="currentColor" stroke-width="3.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="text-sm leading-relaxed text-muted-foreground">Combines natural compounds rooted in traditional male wellness practices</span></li>
 <li class="flex items-start gap-2.5"><span class="mt-1 flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-primary p-0.5"><svg aria-hidden="true" class="h-3 w-3 text-white" fill="none" stroke="currentColor" stroke-width="3.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="text-sm leading-relaxed text-muted-foreground">Plant-based approach crafted to support firmness, stamina, and daily disposition</span></li>
-<li class="flex items-start gap-2.5"><span class="mt-1 flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-primary p-0.5"><svg aria-hidden="true" class="h-3 w-3 text-white" fill="none" stroke="currentColor" stroke-width="3.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="text-sm leading-relaxed text-muted-foreground">Works harmoniously with your body’s natural blood flow and energy processes</span></li>
+<li class="flex items-start gap-2.5"><span class="mt-1 flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-primary p-0.5"><svg aria-hidden="true" class="h-3 w-3 text-white" fill="none" stroke="currentColor" stroke-width="3.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="text-sm leading-relaxed text-muted-foreground">Works harmoniously with your body's natural blood flow and energy processes</span></li>
 </ul>
 </div>
-
 <div class="cs-ing-panel rounded-[20px] border border-[#c3e6d3] bg-white p-6 shadow-sm sm:p-8" hidden id="cs-panel-mct">
 <h3 class="font-display text-xl font-extrabold tracking-tight text-secondary">Simple Daily Capsule Routine</h3>
 <ul class="mt-4 space-y-3">
@@ -1124,15 +1101,12 @@ CLAIM MY DISCOUNT NOW
 </div>
 </div>
 </section>
-
-<!-- Banner de Oferta -->
 <section aria-label="Special Bundle Offer" class="cv-auto bg-white py-8 sm:py-12">
 <div class="cs-offer-desktop">
 <a aria-label="Claim VigorBoost Special Offer" class="block w-full" href="https://order.wealthpay.io/xbhdoacvt16u?hid=b2lkPW9mZl8yMjc4OTkxJmFpZD1hZmZfNDAyMzczMSZ1aWQ9YmxfMDMzMDE3Ng%3D%3D&amp;affid=aff_4023731" rel="nofollow sponsored noopener">
 <img alt="VigorBoost bundle offer — Save up to 78% today" class="h-auto w-full" decoding="async" height="683" loading="lazy" src="./images/offer-bannerboost.webp" style="color:transparent;display:block" width="2048">
 </a>
 </div>
-
 <div class="cs-offer-mobile">
 <div class="mx-auto max-w-[1200px] px-4">
 <div class="relative overflow-hidden rounded-[20px] bg-gradient-to-br from-[#f5faf7] via-[#ecf5f0] to-[#d0ecdd] shadow-md">
@@ -1163,8 +1137,6 @@ TRY IT NOW
 </div>
 </div>
 </section>
-
-<!-- Tabela Comparativa -->
 <section aria-label="VigorBoost vs Generic Supplements Comparison" class="cv-auto relative overflow-hidden bg-[#3a9665] py-14 sm:py-20">
 <div class="relative mx-auto grid max-w-[1200px] gap-12 px-4 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-10">
 <div class="grid grid-cols-2 gap-3 pt-16 sm:gap-4 sm:pt-20">
@@ -1181,7 +1153,6 @@ TRY IT NOW
 <li class="flex min-h-[84px] items-center gap-3 px-3 py-3 sm:px-4"><span class="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-full bg-[#e7f3ed] shadow-sm"><svg aria-hidden="true" class="h-4 w-4 text-[#239056]" fill="none" stroke="currentColor" stroke-width="3.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="text-sm font-semibold leading-snug text-white sm:text-base">90-Day Guarantee &amp; Free Shipping</span></li>
 </ul>
 </div>
-
 <div class="relative rounded-[18px] bg-[#e7f3ed] shadow-lg">
 <div class="absolute -top-12 left-1/2 flex h-28 w-28 -translate-x-1/2 items-center justify-center overflow-hidden rounded-full border-4 border-[#e7f3ed] bg-white shadow-md sm:-top-14 sm:h-32 sm:w-32">
 <img alt="Unauthorized or generic store-brand supplement" class="object-contain p-3" decoding="async" loading="lazy" src="./images/generic-bottle.svg" style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent">
@@ -1196,7 +1167,6 @@ TRY IT NOW
 </ul>
 </div>
 </div>
-
 <div class="flex flex-col justify-center">
 <h2 class="text-center font-display text-4xl font-extrabold leading-[1.05] tracking-tight text-white sm:text-5xl lg:text-left lg:text-6xl">VigorBoost Scam Alert: Buy Official Only</h2>
 <ul class="mt-8 space-y-5">
@@ -1230,8 +1200,6 @@ Try Risk-Free Today
 </div>
 </div>
 </section>
-
-<!-- Timeline Semana a Semana -->
 <section aria-label="Week by Week Timeline" class="cv-auto bg-white py-14 sm:py-20">
 <div class="mx-auto max-w-[1200px] px-4">
 <p class="text-center font-display text-sm font-extrabold uppercase tracking-[0.2em] text-primary lg:hidden">Your Progress Roadmap</p>
@@ -1248,7 +1216,6 @@ Try Risk-Free Today
 <h3 class="font-display text-3xl font-semibold tracking-tight text-[#161c19] sm:text-4xl">What You May Notice With Consistent Use</h3>
 <p class="mt-5 max-w-[440px] text-sm leading-relaxed text-[#133624] sm:text-base">Consistency is key to supporting your long-term male vitality and stamina goals.</p>
 </div>
-
 <ol class="relative border-l-2 border-[#40ab72]/60 pl-6 sm:pl-8">
 <li class="relative pb-9">
 <span class="absolute -left-[33px] top-1.5 flex h-5 w-5 items-center justify-center rounded-full border-2 border-[#40ab72] bg-white sm:-left-[41px]"><span class="h-2.5 w-2.5 rounded-full bg-[#40ab72]"></span></span>
@@ -1259,7 +1226,6 @@ Try Risk-Free Today
 <li class="flex items-start gap-2.5"><svg aria-hidden="true" class="mt-1 h-3.5 w-3.5 flex-shrink-0 text-[#40ab72]" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="text-sm leading-relaxed text-[#161c19] sm:text-[15px]">Natural compounds begin supporting healthy blood flow</span></li>
 </ul>
 </li>
-
 <li class="relative pb-9">
 <span class="absolute -left-[33px] top-1.5 flex h-5 w-5 items-center justify-center rounded-full border-2 border-[#40ab72] bg-white sm:-left-[41px]"><span class="h-2.5 w-2.5 rounded-full bg-[#40ab72]"></span></span>
 <p class="rounded-[8px] bg-[#40ab72] px-4 py-2 font-display text-sm font-extrabold tracking-tight text-white sm:text-base">Weeks 2–4: Stronger Stamina Builds</p>
@@ -1269,7 +1235,6 @@ Try Risk-Free Today
 <li class="flex items-start gap-2.5"><svg aria-hidden="true" class="mt-1 h-3.5 w-3.5 flex-shrink-0 text-[#40ab72]" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="text-sm leading-relaxed text-[#161c19] sm:text-[15px]">Balanced male wellness without unwanted surprises</span></li>
 </ul>
 </li>
-
 <li class="relative pb-9">
 <span class="absolute -left-[33px] top-1.5 flex h-5 w-5 items-center justify-center rounded-full border-2 border-[#40ab72] bg-white sm:-left-[41px]"><span class="h-2.5 w-2.5 rounded-full bg-[#40ab72]"></span></span>
 <p class="rounded-[8px] bg-[#40ab72] px-4 py-2 font-display text-sm font-extrabold tracking-tight text-white sm:text-base">Weeks 4–8: Peak Daily Confidence</p>
@@ -1279,7 +1244,6 @@ Try Risk-Free Today
 <li class="flex items-start gap-2.5"><svg aria-hidden="true" class="mt-1 h-3.5 w-3.5 flex-shrink-0 text-[#40ab72]" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="text-sm leading-relaxed text-[#161c19] sm:text-[15px]">Steadier confidence across work, fitness, and personal life</span></li>
 </ul>
 </li>
-
 <li class="relative">
 <span class="absolute -left-[33px] top-1.5 flex h-5 w-5 items-center justify-center rounded-full border-2 border-[#40ab72] bg-white sm:-left-[41px]"><span class="h-2.5 w-2.5 rounded-full bg-[#40ab72]"></span></span>
 <p class="rounded-[8px] bg-[#40ab72] px-4 py-2 font-display text-sm font-extrabold tracking-tight text-white sm:text-base">Week 8+: Sustained Vitality</p>
@@ -1292,12 +1256,10 @@ Try Risk-Free Today
 </div>
 </div>
 </section>
-
-<!-- Box de Oferta & Garantia -->
 <section aria-label="Order Packages and Guarantee" class="cv-auto mx-auto max-w-[1200px] scroll-mt-6 px-4 py-14 sm:py-20" id="offer">
 <div class="grid gap-6 lg:grid-cols-2 lg:items-start">
 <div class="flex flex-col justify-between rounded-[20px] border border-border bg-gradient-to-b from-[#f4faf7] to-[#e0efe7] p-0 shadow-sm">
-<img alt="VigorBoost bottle presentation" loading="lazy" src="./images/017booster.webp">
+<img alt="VigorBoost bottle presentation" loading="lazy" decoding="async" src="./images/017booster.webp">
 </div>
 <div class="rounded-[20px] border border-border bg-white p-7 shadow-md sm:p-9 lg:sticky lg:top-6">
 <h2 class="font-display text-3xl font-extrabold tracking-tight text-secondary sm:text-4xl">Get Started With VigorBoost</h2>
@@ -1339,7 +1301,6 @@ All transactions are secure and encrypted
 <p class="mt-3 text-center text-xs text-muted-foreground"><strong class="font-bold text-secondary">Note:</strong> Sold exclusively online — not on Amazon, eBay, or Walmart.</p>
 </div>
 </div>
-
 <div class="cs-guarantee mt-6 overflow-hidden rounded-[20px] border border-[#c3e6d3] shadow-sm">
 <div class="cs-guarantee-inner">
 <div class="cs-guarantee-seal">
@@ -1353,8 +1314,6 @@ All transactions are secure and encrypted
 </div>
 </div>
 </section>
-
-<!-- Reviews Detalhados -->
 <section aria-label="Verified Customer Ratings" class="cv-auto mx-auto max-w-[1000px] px-4 py-14 sm:py-20">
 <h2 class="text-center font-display text-3xl font-extrabold tracking-tight text-secondary sm:text-4xl">See What Verified Customers Are Saying About VigorBoost</h2>
 <div class="mt-8 flex flex-col items-center gap-8 rounded-[20px] border border-border bg-white p-7 shadow-sm sm:flex-row sm:justify-center sm:gap-14">
@@ -1371,7 +1330,6 @@ All transactions are secure and encrypted
 <div class="flex items-center gap-2"><span class="w-8 text-right text-xs font-bold text-muted-foreground">1★</span><div class="h-2.5 flex-1 overflow-hidden rounded-full bg-muted"><div class="h-full rounded-full bg-[#f5a623]" style="width:0%"></div></div><span class="w-8 text-xs text-muted-foreground">0</span></div>
 </div>
 </div>
-
 <div class="mt-8 grid gap-5 sm:grid-cols-2">
 <article class="rounded-[16px] border border-border bg-white p-6 shadow-sm">
 <div class="flex items-center justify-between gap-2">
@@ -1382,7 +1340,6 @@ All transactions are secure and encrypted
 <p class="mt-1.5 text-sm leading-relaxed text-muted-foreground">I was skeptical at first, but within two weeks I noticed a real difference in my daily performance and stamina. My wife even commented on my improved confidence without me saying a word. It has become a staple in my daily routine.</p>
 <p class="mt-3 text-xs font-bold text-secondary">James T. <span class="font-normal text-muted-foreground">· Austin, TX</span></p>
 </article>
-
 <article class="rounded-[16px] border border-border bg-white p-6 shadow-sm">
 <div class="flex items-center justify-between gap-2">
 <span class="text-[#f5a623]">★★★★★</span>
@@ -1392,7 +1349,6 @@ All transactions are secure and encrypted
 <p class="mt-1.5 text-sm leading-relaxed text-muted-foreground">My biggest issue was stamina during long days. After about 10 days of using VigorBoost, I was staying energized longer and lasting way more than I expected. I highly recommend the 3 bottle kit for the best results.</p>
 <p class="mt-3 text-xs font-bold text-secondary">William R. <span class="font-normal text-muted-foreground">· Miami, FL</span></p>
 </article>
-
 <article class="rounded-[16px] border border-border bg-white p-6 shadow-sm">
 <div class="flex items-center justify-between gap-2">
 <span class="text-[#f5a623]">★★★★★</span>
@@ -1402,7 +1358,6 @@ All transactions are secure and encrypted
 <p class="mt-1.5 text-sm leading-relaxed text-muted-foreground">I noticed a difference in just 5 days. I felt fuller and heavier, and my overall endurance improved significantly. It is a natural way to support my performance without any unwanted side effects.</p>
 <p class="mt-3 text-xs font-bold text-secondary">Thomas W. <span class="font-normal text-muted-foreground">· Chicago, IL</span></p>
 </article>
-
 <article class="rounded-[16px] border border-border bg-white p-6 shadow-sm">
 <div class="flex items-center justify-between gap-2">
 <span class="text-[#f5a623]">★★★★★</span>
@@ -1414,16 +1369,12 @@ All transactions are secure and encrypted
 </article>
 </div>
 </section>
-
-<!-- FAQ Completo -->
 <section aria-label="Frequently Asked Questions" class="cv-auto bg-muted py-14 sm:py-20">
 <div class="mx-auto max-w-[820px] px-4">
 <h2 class="text-center font-display text-3xl font-extrabold tracking-tight text-secondary sm:text-4xl">Frequently Asked Questions About VigorBoost</h2>
-
 <div class="mt-10">
 <p class="font-display text-sm font-extrabold uppercase tracking-[0.2em] text-primary">Formula &amp; Safety</p>
 <div class="mt-3 divide-y divide-border rounded-[16px] border border-border bg-white shadow-sm">
-
 <div>
 <button type="button" aria-expanded="true" aria-controls="faq-1" class="flex w-full items-center justify-between gap-3 px-5 py-4 text-left">
 <span class="font-display text-base font-bold tracking-tight text-secondary">What is VigorBoost?</span>
@@ -1437,7 +1388,6 @@ All transactions are secure and encrypted
 </div>
 </div>
 </div>
-
 <div>
 <button type="button" aria-expanded="false" aria-controls="faq-2" class="flex w-full items-center justify-between gap-3 px-5 py-4 text-left">
 <span class="font-display text-base font-bold tracking-tight text-secondary">How does VigorBoost work?</span>
@@ -1451,7 +1401,6 @@ All transactions are secure and encrypted
 </div>
 </div>
 </div>
-
 <div>
 <button type="button" aria-expanded="false" aria-controls="faq-3" class="flex w-full items-center justify-between gap-3 px-5 py-4 text-left">
 <span class="font-display text-base font-bold tracking-tight text-secondary">Is VigorBoost safe for me?</span>
@@ -1465,7 +1414,6 @@ All transactions are secure and encrypted
 </div>
 </div>
 </div>
-
 <div>
 <button type="button" aria-expanded="false" aria-controls="faq-4" class="flex w-full items-center justify-between gap-3 px-5 py-4 text-left">
 <span class="font-display text-base font-bold tracking-tight text-secondary">How and when should I use VigorBoost?</span>
@@ -1479,14 +1427,11 @@ All transactions are secure and encrypted
 </div>
 </div>
 </div>
-
 </div>
 </div>
-
 <div class="mt-10">
 <p class="font-display text-sm font-extrabold uppercase tracking-[0.2em] text-primary">Orders &amp; Guarantee</p>
 <div class="mt-3 divide-y divide-border rounded-[16px] border border-border bg-white shadow-sm">
-
 <div>
 <button type="button" aria-expanded="false" aria-controls="faq-5" class="flex w-full items-center justify-between gap-3 px-5 py-4 text-left">
 <span class="font-display text-base font-bold tracking-tight text-secondary">Can you remind me about the guarantee?</span>
@@ -1500,7 +1445,6 @@ All transactions are secure and encrypted
 </div>
 </div>
 </div>
-
 <div>
 <button type="button" aria-expanded="false" aria-controls="faq-6" class="flex w-full items-center justify-between gap-3 px-5 py-4 text-left">
 <span class="font-display text-base font-bold tracking-tight text-secondary">Where can I buy VigorBoost?</span>
@@ -1514,7 +1458,6 @@ All transactions are secure and encrypted
 </div>
 </div>
 </div>
-
 <div>
 <button type="button" aria-expanded="false" aria-controls="faq-7" class="flex w-full items-center justify-between gap-3 px-5 py-4 text-left">
 <span class="font-display text-base font-bold tracking-tight text-secondary">How can I avoid counterfeit VigorBoost offers?</span>
@@ -1528,13 +1471,10 @@ All transactions are secure and encrypted
 </div>
 </div>
 </div>
-
 </div>
 </div>
 </div>
 </section>
-
-<!-- Rodapé Editorial e Legal -->
 <style>
 #clx-footer{all:revert;display:block!important;background:#f4f4f4!important;color:#555555!important;margin:0!important;padding:40px 16px 86px!important;border-top:1px solid rgba(0,0,0,.08)!important;font-family:Arial,Helvetica,sans-serif!important;clear:both;position:relative;z-index:1}
 #clx-footer *{box-sizing:border-box;font-family:inherit!important;letter-spacing:normal!important;text-transform:none!important;text-shadow:none!important;float:none!important}
@@ -1546,7 +1486,6 @@ All transactions are secure and encrypted
 #clx-footer .clx-kw{text-align:center!important;opacity:.85}
 #clx-footer .clx-copy{text-align:center!important;margin:18px 0 0!important;padding:0!important;font-size:12px!important;line-height:1.4!important;color:#555555!important}
 </style>
-
 <footer id="clx-footer" role="contentinfo">
 <div class="clx-in">
 <nav aria-label="Footer legal links" class="clx-links">
@@ -1560,8 +1499,6 @@ All transactions are secure and encrypted
 <p class="clx-copy">© 2026 · vigorboost.men · All Rights Reserved</p>
 </div>
 </footer>
-
-<!-- Barra Fixa Inferior -->
 <div id="sticky-cta-bar" class="fixed inset-x-0 bottom-0 z-50 border-t border-border bg-white/95 shadow-[0_-4px_20px_rgba(0,0,0,0.12)] backdrop-blur transition-transform duration-300 translate-y-full">
 <div class="mx-auto flex max-w-[1200px] items-center justify-center gap-3 px-4 py-3 sm:justify-between">
 <div class="hidden sm:block">
@@ -1573,163 +1510,154 @@ BUY NOW &amp; SAVE
 </a>
 </div>
 </div>
-
 </main>
-
 <script>
 (function(){
-  function ready(fn){ if(document.readyState!=='loading') fn(); else document.addEventListener('DOMContentLoaded', fn); }
-  function hasCls(el,c){ return (' '+(el.getAttribute('class')||'')+' ').indexOf(' '+c+' ')>=0; }
-  function addCls(el,c){ if(!hasCls(el,c)) el.setAttribute('class', ((el.getAttribute('class')||'')+' '+c).trim()); }
-  function rmCls(el,c){ el.setAttribute('class', (' '+(el.getAttribute('class')||'')+' ').split(' '+c+' ').join(' ').trim()); }
-
-  ready(function(){
-    var main = document.getElementById('main-product-image');
-    var thumbs = Array.prototype.slice.call(document.querySelectorAll('button[aria-pressed][aria-label^="View image"]'));
-    if(main && thumbs.length){
-      thumbs.forEach(function(btn){
-        btn.addEventListener('click', function(){
-          var ti = btn.querySelector('img'); if(!ti) return;
-          main.setAttribute('src', ti.getAttribute('src'));
-          main.setAttribute('alt', ti.getAttribute('alt') || main.alt);
-          thumbs.forEach(function(b){
-            b.setAttribute('aria-pressed','false');
-            rmCls(b,'border-primary'); rmCls(b,'shadow-md');
-            addCls(b,'border-border'); addCls(b,'opacity-80');
-          });
-          btn.setAttribute('aria-pressed','true');
-          rmCls(btn,'border-border'); rmCls(btn,'opacity-80');
-          addCls(btn,'border-primary'); addCls(btn,'shadow-md');
-        });
-      });
-    }
-
-    Array.prototype.slice.call(document.querySelectorAll('.cs-marquee')).forEach(function(track){
-      var kids = track.children; if(kids.length < 2 || kids.length % 2 !== 0) return;
-      var dur = parseFloat(track.getAttribute('data-duration')) || 30;
-      var half = 0, pos = 0, last = null, paused = false;
-      function measure(){ var h = kids[kids.length/2].offsetLeft - kids[0].offsetLeft; if(h > 0) half = h; }
-      function frame(t){
-        if(last === null) last = t;
-        var dt = Math.min(t - last, 100); last = t;
-        if(!paused && half > 0){
-          pos += (half / (dur * 1000)) * dt;
-          if(pos >= half) pos -= half;
-          track.style.transform = 'translate3d(-' + pos.toFixed(2) + 'px,0,0)';
-        }
-        window.requestAnimationFrame(frame);
-      }
-      track.style.willChange = 'transform';
-      track.addEventListener('mouseenter', function(){ paused = true; });
-      track.addEventListener('mouseleave', function(){ paused = false; });
-      measure();
-      if(window.ResizeObserver){ new ResizeObserver(measure).observe(track); }
-      window.requestAnimationFrame(frame);
-    });
-
-    var hotspots = Array.prototype.slice.call(document.querySelectorAll('.cs-ing-hotspot'));
-    hotspots.forEach(function(h){
-      h.addEventListener('click', function(){
-        var target = document.getElementById(h.getAttribute('data-target')); if(!target) return;
-        var open = h.getAttribute('aria-expanded') === 'true';
-        hotspots.forEach(function(o){
-          o.setAttribute('aria-expanded','false'); rmCls(o,'is-active');
-          var p = document.getElementById(o.getAttribute('data-target')); if(p) p.hidden = true;
-        });
-        if(!open){
-          h.setAttribute('aria-expanded','true'); addCls(h,'is-active'); target.hidden = false;
-        }
-      });
-    });
-
-    Array.prototype.slice.call(document.querySelectorAll('.cs-testi')).forEach(function(root){
-      var track = root.querySelector('.cs-testi-track'), slides = Array.prototype.slice.call(root.querySelectorAll('.cs-testi-slide'));
-      var dots = root.querySelector('.cs-testi-dots'), prev = root.querySelector('.cs-testi-prev'), next = root.querySelector('.cs-testi-next');
-      if(!track || !slides.length) return;
-      var page = 0, per = 3, pages = 1;
-      function perView(){ var w = window.innerWidth; return w < 640 ? 1 : (w < 1024 ? 2 : 3); }
-      function render(){
-        per = perView();
-        pages = Math.max(1, Math.ceil(slides.length / per)); if(page > pages - 1) page = pages - 1;
-        track.style.transform = 'translateX(-' + (page * 100) + '%)';
-        dots.innerHTML = '';
-        for(var i = 0; i < pages; i++){
-          var d = document.createElement('button');
-          d.type = 'button'; d.className = 'cs-testi-dot' + (i === page ? ' is-active' : '');
-          d.setAttribute('role','tab'); d.setAttribute('aria-label','Go to testimonials page ' + (i + 1));
-          d.setAttribute('aria-selected', String(i === page));
-          (function(idx){ d.addEventListener('click', function(){ page = idx; render(); }); })(i);
-          dots.appendChild(d);
-        }
-      }
-      prev.addEventListener('click', function(){ page = (page - 1 + pages) % pages; render(); });
-      next.addEventListener('click', function(){ page = (page + 1) % pages; render(); });
-      window.addEventListener('resize', render, {passive: true});
-      render();
-    });
-
-    Array.prototype.slice.call(document.querySelectorAll('button[aria-expanded][aria-controls]')).forEach(function(btn){
-      if(hasCls(btn, 'cs-ing-hotspot')) return;
-      btn.addEventListener('click', function(){
-        var panel = document.getElementById(btn.getAttribute('aria-controls'));
-        var svg = btn.querySelector('svg');
-        var next = btn.getAttribute('aria-expanded') !== 'true';
-        btn.setAttribute('aria-expanded', String(next));
-        if(panel){
-          if(next) panel.className = panel.className.replace(/grid-rows-\[0fr\]/,'grid-rows-[1fr]').replace(/opacity-0/,'opacity-100');
-          else panel.className = panel.className.replace(/grid-rows-\[1fr\]/,'grid-rows-[0fr]').replace(/opacity-100/,'opacity-0');
-        }
-        if(svg){ if(next) addCls(svg,'rotate-180'); else rmCls(svg,'rotate-180'); }
-      });
-    });
-
-    var sticky = document.getElementById('sticky-cta-bar');
-    if(sticky){
-      function onScroll(){
-        if(window.scrollY > 700){ rmCls(sticky,'translate-y-full'); addCls(sticky,'translate-y-0'); }
-        else { rmCls(sticky,'translate-y-0'); addCls(sticky,'translate-y-full'); }
-      }
-      window.addEventListener('scroll', onScroll, {passive: true});
-      onScroll();
-    }
-
-    if(typeof navigator !== 'undefined' && navigator.modelContext && typeof navigator.modelContext.provideContext === 'function'){
-      navigator.modelContext.provideContext({
-        tools: [
-          {
-            name: 'get_product_summary',
-            description: 'Returns structured product details, pricing, key benefits, usage instructions, and guarantee terms for VigorBoost.',
-            inputSchema: { type: 'object', properties: {} },
-            execute: async function(){
-              return {
-                product: 'VigorBoost',
-                price: '79.00 USD (1 Bottle), 89.00 USD (2 Bottles), 99.00 USD (3 Bottles)',
-                format: 'Natural dietary supplement capsules',
-                dosage: 'Follow the recommended daily serving on the official label',
-                keyBenefits: [
-                  'Support stamina and daily energy levels',
-                  'Natural vitality and healthy blood flow',
-                  'Daily confidence and physical readiness'
-                ],
-                guarantee: '90-day money-back guarantee (optional 365-day protection for $29.95 at checkout)',
-                checkoutUrl: 'https://order.wealthpay.io/xbhdoacvt16u?hid=b2lkPW9mZl8yMjc4OTkxJmFpZD1hZmZfNDAyMzczMSZ1aWQ9YmxfMDMzMDE3Ng%3D%3D&affid=aff_4023731'
-              };
-            }
-          },
-          {
-            name: 'expand_all_faqs',
-            description: 'Expands all FAQ and product detail accordions so full text is visible in the DOM.',
-            inputSchema: { type: 'object', properties: {} },
-            execute: async function(){
-              var closed = document.querySelectorAll('button[aria-expanded="false"][aria-controls]');
-              closed.forEach(function(b){ b.click(); });
-              return { expandedCount: closed.length };
-            }
-          }
-        ]
-      });
-    }
-  });
+function ready(fn){ if(document.readyState!=='loading') fn(); else document.addEventListener('DOMContentLoaded', fn); }
+function hasCls(el,c){ return (' '+(el.getAttribute('class')||'')+' ').indexOf(' '+c+' ')>=0; }
+function addCls(el,c){ if(!hasCls(el,c)) el.setAttribute('class', ((el.getAttribute('class')||'')+' '+c).trim()); }
+function rmCls(el,c){ el.setAttribute('class', (' '+(el.getAttribute('class')||'')+' ').split(' '+c+' ').join(' ').trim()); }
+ready(function(){
+var main = document.getElementById('main-product-image');
+var thumbs = Array.prototype.slice.call(document.querySelectorAll('button[aria-pressed][aria-label^="View image"]'));
+if(main && thumbs.length){
+thumbs.forEach(function(btn){
+btn.addEventListener('click', function(){
+var ti = btn.querySelector('img'); if(!ti) return;
+main.setAttribute('src', ti.getAttribute('src'));
+main.setAttribute('alt', ti.getAttribute('alt') || main.alt);
+thumbs.forEach(function(b){
+b.setAttribute('aria-pressed','false');
+rmCls(b,'border-primary'); rmCls(b,'shadow-md');
+addCls(b,'border-border'); addCls(b,'opacity-80');
+});
+btn.setAttribute('aria-pressed','true');
+rmCls(btn,'border-border'); rmCls(btn,'opacity-80');
+addCls(btn,'border-primary'); addCls(btn,'shadow-md');
+});
+});
+}
+Array.prototype.slice.call(document.querySelectorAll('.cs-marquee')).forEach(function(track){
+var kids = track.children; if(kids.length < 2 || kids.length % 2 !== 0) return;
+var dur = parseFloat(track.getAttribute('data-duration')) || 30;
+var half = 0, pos = 0, last = null, paused = false;
+function measure(){ var h = kids[kids.length/2].offsetLeft - kids[0].offsetLeft; if(h > 0) half = h; }
+function frame(t){
+if(last === null) last = t;
+var dt = Math.min(t - last, 100); last = t;
+if(!paused && half > 0){
+pos += (half / (dur * 1000)) * dt;
+if(pos >= half) pos -= half;
+track.style.transform = 'translate3d(-' + pos.toFixed(2) + 'px,0,0)';
+}
+window.requestAnimationFrame(frame);
+}
+track.style.willChange = 'transform';
+track.addEventListener('mouseenter', function(){ paused = true; });
+track.addEventListener('mouseleave', function(){ paused = false; });
+measure();
+if(window.ResizeObserver){ new ResizeObserver(measure).observe(track); }
+window.requestAnimationFrame(frame);
+});
+var hotspots = Array.prototype.slice.call(document.querySelectorAll('.cs-ing-hotspot'));
+hotspots.forEach(function(h){
+h.addEventListener('click', function(){
+var target = document.getElementById(h.getAttribute('data-target')); if(!target) return;
+var open = h.getAttribute('aria-expanded') === 'true';
+hotspots.forEach(function(o){
+o.setAttribute('aria-expanded','false'); rmCls(o,'is-active');
+var p = document.getElementById(o.getAttribute('data-target')); if(p) p.hidden = true;
+});
+if(!open){
+h.setAttribute('aria-expanded','true'); addCls(h,'is-active'); target.hidden = false;
+}
+});
+});
+Array.prototype.slice.call(document.querySelectorAll('.cs-testi')).forEach(function(root){
+var track = root.querySelector('.cs-testi-track'), slides = Array.prototype.slice.call(root.querySelectorAll('.cs-testi-slide'));
+var dots = root.querySelector('.cs-testi-dots'), prev = root.querySelector('.cs-testi-prev'), next = root.querySelector('.cs-testi-next');
+if(!track || !slides.length) return;
+var page = 0, per = 3, pages = 1;
+function perView(){ var w = window.innerWidth; return w < 640 ? 1 : (w < 1024 ? 2 : 3); }
+function render(){
+per = perView();
+pages = Math.max(1, Math.ceil(slides.length / per)); if(page > pages - 1) page = pages - 1;
+track.style.transform = 'translateX(-' + (page * 100) + '%)';
+dots.innerHTML = '';
+for(var i = 0; i < pages; i++){
+var d = document.createElement('button');
+d.type = 'button'; d.className = 'cs-testi-dot' + (i === page ? ' is-active' : '');
+d.setAttribute('role','tab'); d.setAttribute('aria-label','Go to testimonials page ' + (i + 1));
+d.setAttribute('aria-selected', String(i === page));
+(function(idx){ d.addEventListener('click', function(){ page = idx; render(); }); })(i);
+dots.appendChild(d);
+}
+}
+prev.addEventListener('click', function(){ page = (page - 1 + pages) % pages; render(); });
+next.addEventListener('click', function(){ page = (page + 1) % pages; render(); });
+window.addEventListener('resize', render, {passive: true});
+render();
+});
+Array.prototype.slice.call(document.querySelectorAll('button[aria-expanded][aria-controls]')).forEach(function(btn){
+if(hasCls(btn, 'cs-ing-hotspot')) return;
+btn.addEventListener('click', function(){
+var panel = document.getElementById(btn.getAttribute('aria-controls'));
+var svg = btn.querySelector('svg');
+var next = btn.getAttribute('aria-expanded') !== 'true';
+btn.setAttribute('aria-expanded', String(next));
+if(panel){
+if(next) panel.className = panel.className.replace(/grid-rows-\[0fr\]/,'grid-rows-[1fr]').replace(/opacity-0/,'opacity-100');
+else panel.className = panel.className.replace(/grid-rows-\[1fr\]/,'grid-rows-[0fr]').replace(/opacity-100/,'opacity-0');
+}
+if(svg){ if(next) addCls(svg,'rotate-180'); else rmCls(svg,'rotate-180'); }
+});
+});
+var sticky = document.getElementById('sticky-cta-bar');
+if(sticky){
+function onScroll(){
+if(window.scrollY > 700){ rmCls(sticky,'translate-y-full'); addCls(sticky,'translate-y-0'); }
+else { rmCls(sticky,'translate-y-0'); addCls(sticky,'translate-y-full'); }
+}
+window.addEventListener('scroll', onScroll, {passive: true});
+onScroll();
+}
+if(typeof navigator !== 'undefined' && navigator.modelContext && typeof navigator.modelContext.provideContext === 'function'){
+navigator.modelContext.provideContext({
+tools: [
+{
+name: 'get_product_summary',
+description: 'Returns structured product details, pricing, key benefits, usage instructions, and guarantee terms for VigorBoost.',
+inputSchema: { type: 'object', properties: {} },
+execute: async function(){
+return {
+product: 'VigorBoost',
+price: '79.00 USD (1 Bottle), 89.00 USD (2 Bottles), 99.00 USD (3 Bottles)',
+format: 'Natural dietary supplement capsules',
+dosage: 'Follow the recommended daily serving on the official label',
+keyBenefits: [
+'Support stamina and daily energy levels',
+'Natural vitality and healthy blood flow',
+'Daily confidence and physical readiness'
+],
+guarantee: '90-day money-back guarantee (optional 365-day protection for $29.95 at checkout)',
+checkoutUrl: 'https://order.wealthpay.io/xbhdoacvt16u?hid=b2lkPW9mZl8yMjc4OTkxJmFpZD1hZmZfNDAyMzczMSZ1aWQ9YmxfMDMzMDE3Ng%3D%3D&affid=aff_4023731'
+};
+}
+},
+{
+name: 'expand_all_faqs',
+description: 'Expands all FAQ and product detail accordions so full text is visible in the DOM.',
+inputSchema: { type: 'object', properties: {} },
+execute: async function(){
+var closed = document.querySelectorAll('button[aria-expanded="false"][aria-controls]');
+closed.forEach(function(b){ b.click(); });
+return { expandedCount: closed.length };
+}
+}
+]
+});
+}
+});
 })();
 </script>
 </body>
