@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vigorboost.men/1boostreview/sitemap.xml
